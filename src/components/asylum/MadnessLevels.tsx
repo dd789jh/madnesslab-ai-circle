@@ -28,7 +28,7 @@ const levels = [
 
 const MadnessLevels = () => {
   return (
-    <section className="py-20 md:py-32 bg-gradient-dark">
+    <section className="py-20 md:py-32 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary/10 border border-primary/30 mb-6">
@@ -47,7 +47,7 @@ const MadnessLevels = () => {
           {levels.map((level, index) => (
             <Card 
               key={index}
-              className="border-border bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all hover:shadow-cyber hover:-translate-y-2"
+              className="border-border bg-card/50 backdrop-blur-sm hover:border-primary/50 transition-all hover:shadow-medium hover:-translate-y-2"
             >
               <CardHeader>
                 <div className="flex items-center justify-between mb-4">

@@ -18,7 +18,7 @@ const AsylumCTA = () => {
             </p>
           </div>
 
-          <div className="p-8 md:p-12 rounded-2xl bg-gradient-dark border border-primary/20 shadow-cyber mb-12">
+          <div className="p-8 md:p-12 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium mb-12">
             <div className="max-w-xl mx-auto">
               <h3 className="text-xl md:text-2xl font-bold text-center mb-8">
                 <span className="text-primary">立即申请</span> 加入 AI 疯人院
@@ -44,7 +44,7 @@ const AsylumCTA = () => {
 
               <Button 
                 size="lg" 
-                className="w-full group shadow-glow-blue text-base font-semibold h-12"
+                className="w-full group shadow-medium text-base font-semibold h-12"
               >
                 申请加入 AI 疯人院
                 <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
@@ -66,7 +66,7 @@ const AsylumCTA = () => {
           {/* Process explanation */}
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             <div className="text-center p-6 rounded-xl bg-card border border-border">
-              <div className="w-10 h-10 rounded-full bg-gradient-cyber flex items-center justify-center mx-auto mb-4 text-white font-bold">
+              <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 1
               </div>
               <h4 className="font-semibold mb-2">提交申请</h4>
@@ -76,7 +76,7 @@ const AsylumCTA = () => {
             </div>
 
             <div className="text-center p-6 rounded-xl bg-card border border-border">
-              <div className="w-10 h-10 rounded-full bg-gradient-cyber flex items-center justify-center mx-auto mb-4 text-white font-bold">
+              <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 2
               </div>
               <h4 className="font-semibold mb-2">初步沟通</h4>
@@ -86,7 +86,7 @@ const AsylumCTA = () => {
             </div>
 
             <div className="text-center p-6 rounded-xl bg-card border border-border">
-              <div className="w-10 h-10 rounded-full bg-gradient-cyber flex items-center justify-center mx-auto mb-4 text-white font-bold">
+              <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 3
               </div>
               <h4 className="font-semibold mb-2">正式入院</h4>

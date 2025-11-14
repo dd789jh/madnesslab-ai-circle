@@ -20,14 +20,14 @@ const AsylumHero = () => {
       {/* Content */}
       <div className="container relative z-10 px-4 py-20 mx-auto text-center">
         <div className="mb-6">
-          <span className="inline-block px-4 py-2 text-sm font-bold tracking-wider uppercase rounded-full bg-primary/10 text-primary border border-primary/30 shadow-glow-blue animate-pulse">
+          <span className="inline-block px-4 py-2 text-sm font-bold tracking-wider uppercase rounded-full bg-primary/10 text-primary border border-primary/30 shadow-soft animate-pulse">
             Welcome to 2049
           </span>
         </div>
         
         <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-6xl lg:text-7xl">
           <span className="block text-foreground">AI 疯人院</span>
-          <span className="block mt-2 text-2xl md:text-4xl lg:text-5xl bg-gradient-cyber bg-clip-text text-transparent">
+          <span className="block mt-2 text-2xl md:text-4xl lg:text-5xl bg-gradient-primary bg-clip-text text-transparent">
             AI Asylum
           </span>
         </h1>
@@ -41,7 +41,7 @@ const AsylumHero = () => {
         </p>
         
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row mb-16">
-          <Button size="lg" className="group shadow-glow-blue text-base font-semibold">
+          <Button size="lg" className="group shadow-medium text-base font-semibold">
             申请入院 / Join the Asylum
             <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
           </Button>

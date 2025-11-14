@@ -51,9 +51,9 @@ const Mission2049 = () => {
           {missions.map((mission, index) => (
             <div
               key={index}
-              className="group p-6 rounded-xl bg-card border border-border hover:border-primary/50 transition-all hover:shadow-cyber hover:-translate-y-2"
+              className="group p-6 rounded-xl bg-card border border-border hover:border-primary/50 transition-all hover:shadow-medium hover:-translate-y-2"
             >
-              <div className="w-12 h-12 rounded-lg bg-gradient-cyber flex items-center justify-center mb-4 group-hover:shadow-glow-blue transition-shadow">
+              <div className="w-12 h-12 rounded-lg bg-gradient-primary flex items-center justify-center mb-4 group-hover:shadow-soft transition-shadow">
                 <mission.icon className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-lg font-bold mb-2 group-hover:text-primary transition-colors">
@@ -68,8 +68,8 @@ const Mission2049 = () => {
 
         {/* Vision Statement */}
         <div className="mt-20 max-w-4xl mx-auto">
-          <div className="p-8 md:p-12 rounded-2xl bg-gradient-dark border border-primary/20 shadow-cyber">
-            <p className="text-xl md:text-2xl font-bold text-center mb-6 bg-gradient-cyber bg-clip-text text-transparent">
+          <div className="p-8 md:p-12 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium">
+            <p className="text-xl md:text-2xl font-bold text-center mb-6 bg-gradient-primary bg-clip-text text-transparent">
               "普通人学工具，疯人学未来"
             </p>
             <p className="text-base text-center text-muted-foreground">

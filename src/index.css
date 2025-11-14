@@ -9,113 +9,102 @@ All colors MUST be HSL.
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 220 20% 10%;
+    --foreground: 240 10% 15%;
 
-    --card: 0 0% 98%;
-    --card-foreground: 220 20% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 20% 10%;
+    --popover-foreground: 240 10% 15%;
 
-    --primary: 200 100% 50%;
+    --primary: 262 83% 58%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 15% 92%;
-    --secondary-foreground: 220 20% 10%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 240 10% 15%;
 
-    --muted: 210 15% 95%;
-    --muted-foreground: 220 15% 45%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 240 5% 50%;
 
-    --accent: 140 100% 50%;
-    --accent-foreground: 220 20% 10%;
+    --accent: 24 95% 53%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 210 20% 90%;
-    --input: 210 20% 90%;
-    --ring: 200 100% 50%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 262 83% 58%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
 
     /* AI Asylum custom tokens - Light Mode */
-    --neon-blue: 200 100% 50%;
-    --neon-blue-light: 200 100% 65%;
-    --toxic-green: 140 100% 50%;
-    --toxic-green-light: 140 100% 65%;
-    --electric-purple: 280 100% 60%;
-    --cyber-pink: 330 100% 60%;
-    --lab-grey: 220 18% 30%;
+    --deep-purple: 262 83% 58%;
+    --vibrant-orange: 24 95% 53%;
+    --royal-blue: 217 91% 60%;
+    --warm-gold: 45 93% 58%;
+    --soft-pink: 340 82% 67%;
     
     /* Gradients - Light Mode */
-    --gradient-cyber: linear-gradient(135deg, hsl(200 100% 50%), hsl(140 100% 50%));
-    --gradient-electric: linear-gradient(135deg, hsl(200 100% 55%), hsl(280 100% 60%));
-    --gradient-neon: linear-gradient(135deg, hsl(330 100% 60%), hsl(200 100% 55%), hsl(140 100% 55%));
-    --gradient-dark: linear-gradient(180deg, hsl(220 18% 25%), hsl(220 18% 18%));
-    --gradient-card: linear-gradient(135deg, hsl(220 20% 98%), hsl(200 50% 98%));
-    --gradient-hero: linear-gradient(135deg, hsl(200 80% 95%), hsl(140 60% 95%));
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%), hsl(217 91% 60%));
+    --gradient-warm: linear-gradient(135deg, hsl(24 95% 53%), hsl(45 93% 58%));
+    --gradient-hero: linear-gradient(135deg, hsl(262 83% 98%), hsl(217 91% 98%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(262 83% 99%));
+    --gradient-accent: linear-gradient(135deg, hsl(340 82% 67%), hsl(24 95% 53%));
     
-    /* Glows & Shadows */
-    --glow-blue: 0 0 30px hsl(200 100% 50% / 0.4);
-    --glow-green: 0 0 30px hsl(140 100% 50% / 0.4);
-    --glow-purple: 0 0 30px hsl(280 100% 60% / 0.4);
-    --glow-multi: 0 0 40px hsl(200 100% 50% / 0.3), 0 0 60px hsl(140 100% 50% / 0.2);
-    --shadow-cyber: 0 8px 32px hsl(200 100% 50% / 0.2);
-    --shadow-elevated: 0 20px 60px hsl(200 80% 50% / 0.15);
+    /* Shadows */
+    --shadow-soft: 0 4px 24px hsl(262 83% 58% / 0.08);
+    --shadow-medium: 0 8px 32px hsl(262 83% 58% / 0.12);
+    --shadow-large: 0 16px 48px hsl(262 83% 58% / 0.16);
   }
 
   .dark {
-    --background: 220 20% 18%;
-    --foreground: 0 0% 95%;
+    --background: 240 10% 8%;
+    --foreground: 0 0% 98%;
 
-    --card: 220 20% 22%;
-    --card-foreground: 0 0% 95%;
+    --card: 240 8% 12%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 220 20% 22%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 240 8% 12%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 200 100% 60%;
+    --primary: 262 83% 65%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 18% 28%;
-    --secondary-foreground: 0 0% 95%;
+    --secondary: 240 8% 18%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 220 18% 25%;
-    --muted-foreground: 220 10% 70%;
+    --muted: 240 8% 15%;
+    --muted-foreground: 240 5% 65%;
 
-    --accent: 140 100% 50%;
-    --accent-foreground: 220 20% 18%;
+    --accent: 24 95% 60%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 18% 28%;
-    --input: 220 18% 28%;
-    --ring: 200 100% 60%;
+    --border: 240 8% 18%;
+    --input: 240 8% 18%;
+    --ring: 262 83% 65%;
 
     /* AI Asylum custom tokens - Dark Mode */
-    --neon-blue: 200 100% 60%;
-    --neon-blue-light: 200 100% 70%;
-    --toxic-green: 140 100% 50%;
-    --toxic-green-light: 140 100% 60%;
-    --electric-purple: 280 100% 65%;
-    --cyber-pink: 330 100% 65%;
+    --deep-purple: 262 83% 65%;
+    --vibrant-orange: 24 95% 60%;
+    --royal-blue: 217 91% 65%;
+    --warm-gold: 45 93% 65%;
+    --soft-pink: 340 82% 72%;
     
     /* Gradients - Dark Mode */
-    --gradient-cyber: linear-gradient(135deg, hsl(200 100% 60%), hsl(140 100% 50%));
-    --gradient-electric: linear-gradient(135deg, hsl(200 100% 60%), hsl(280 100% 65%));
-    --gradient-neon: linear-gradient(135deg, hsl(330 100% 65%), hsl(200 100% 60%), hsl(140 100% 55%));
-    --gradient-dark: linear-gradient(180deg, hsl(220 20% 18%), hsl(220 20% 15%));
-    --gradient-card: linear-gradient(135deg, hsl(220 20% 22%), hsl(200 30% 25%));
-    --gradient-hero: linear-gradient(135deg, hsl(220 25% 20%), hsl(200 40% 22%));
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 65%), hsl(217 91% 65%));
+    --gradient-warm: linear-gradient(135deg, hsl(24 95% 60%), hsl(45 93% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(240 10% 8%), hsl(262 40% 12%));
+    --gradient-card: linear-gradient(135deg, hsl(240 8% 12%), hsl(262 40% 14%));
+    --gradient-accent: linear-gradient(135deg, hsl(340 82% 72%), hsl(24 95% 60%));
     
-    /* Glows & Shadows */
-    --glow-blue: 0 0 40px hsl(200 100% 60% / 0.5);
-    --glow-green: 0 0 40px hsl(140 100% 50% / 0.5);
-    --glow-purple: 0 0 40px hsl(280 100% 65% / 0.5);
-    --glow-multi: 0 0 50px hsl(200 100% 60% / 0.4), 0 0 70px hsl(140 100% 50% / 0.3);
-    --shadow-cyber: 0 8px 32px hsl(200 100% 60% / 0.3);
-    --shadow-elevated: 0 20px 60px hsl(200 80% 50% / 0.2);
+    /* Shadows */
+    --shadow-soft: 0 4px 24px hsl(262 83% 40% / 0.2);
+    --shadow-medium: 0 8px 32px hsl(262 83% 40% / 0.3);
+    --shadow-large: 0 16px 48px hsl(262 83% 40% / 0.4);
   }
 }
 

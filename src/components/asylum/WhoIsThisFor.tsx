@@ -10,7 +10,7 @@ const targetAudience = [
 
 const WhoIsThisFor = () => {
   return (
-    <section className="py-20 md:py-32 bg-gradient-dark">
+    <section className="py-20 md:py-32 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
@@ -26,9 +26,9 @@ const WhoIsThisFor = () => {
             {targetAudience.map((item, index) => (
               <div 
                 key={index}
-                className="flex items-start gap-4 p-6 rounded-xl bg-card/50 border border-border hover:border-primary/50 transition-all hover:shadow-cyber backdrop-blur-sm"
+                className="flex items-start gap-4 p-6 rounded-xl bg-card/50 border border-border hover:border-primary/50 transition-all hover:shadow-medium backdrop-blur-sm"
               >
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-cyber flex items-center justify-center shadow-glow-blue">
+                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center shadow-soft">
                   <Check className="w-4 h-4 text-white" />
                 </div>
                 <p className="text-base md:text-lg text-foreground flex-1">

@@ -45,9 +45,9 @@ const MemberBenefits = () => {
           {benefits.map((benefit, index) => (
             <div
               key={index}
-              className="group p-8 rounded-xl bg-card border border-border hover:border-primary/50 transition-all hover:shadow-cyber hover:-translate-y-2"
+              className="group p-8 rounded-xl bg-card border border-border hover:border-primary/50 transition-all hover:shadow-medium hover:-translate-y-2"
             >
-              <div className="w-14 h-14 rounded-xl bg-gradient-cyber flex items-center justify-center mb-6 group-hover:shadow-glow-blue transition-shadow">
+              <div className="w-14 h-14 rounded-xl bg-gradient-primary flex items-center justify-center mb-6 group-hover:shadow-soft transition-shadow">
                 <benefit.icon className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors">
@@ -60,9 +60,9 @@ const MemberBenefits = () => {
           ))}
 
           {/* Extra highlight card */}
-          <div className="md:col-span-2 lg:col-span-1 p-8 rounded-xl bg-gradient-dark border border-accent/30 shadow-glow-green">
-            <div className="w-14 h-14 rounded-xl bg-accent flex items-center justify-center mb-6 shadow-glow-green">
-              <Gift className="w-7 h-7 text-accent-foreground" />
+          <div className="md:col-span-2 lg:col-span-1 p-8 rounded-xl bg-gradient-accent border border-accent/30 shadow-medium">
+            <div className="w-14 h-14 rounded-xl bg-white/20 flex items-center justify-center mb-6 shadow-soft">
+              <Gift className="w-7 h-7 text-white" />
             </div>
             <h3 className="text-xl font-bold mb-3 text-accent">
               + 更多隐藏福利

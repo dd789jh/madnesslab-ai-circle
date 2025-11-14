@@ -2,13 +2,13 @@ import { Mail, MessageSquare, Youtube, Twitter } from "lucide-react";
 
 const AsylumFooter = () => {
   return (
-    <footer className="py-16 bg-gradient-dark border-t border-border">
+    <footer className="py-16 bg-gradient-hero border-t border-border">
       <div className="container px-4 mx-auto">
         <div className="max-w-5xl mx-auto">
           {/* Main content */}
           <div className="text-center mb-12">
             <h3 className="text-3xl md:text-4xl font-bold mb-4">
-              <span className="bg-gradient-cyber bg-clip-text text-transparent">
+              <span className="bg-gradient-primary bg-clip-text text-transparent">
                 AI 疯人院
               </span>
             </h3>
@@ -81,21 +81,21 @@ const AsylumFooter = () => {
           <div className="flex justify-center gap-6 mb-12">
             <a 
               href="#" 
-              className="w-10 h-10 rounded-full bg-card border border-primary/30 flex items-center justify-center hover:bg-primary hover:border-primary transition-all hover:shadow-glow-blue"
+              className="w-10 h-10 rounded-full bg-card border border-primary/30 flex items-center justify-center hover:bg-primary hover:border-primary transition-all hover:shadow-soft"
               aria-label="Twitter"
             >
               <Twitter className="w-5 h-5" />
             </a>
             <a 
               href="#" 
-              className="w-10 h-10 rounded-full bg-card border border-accent/30 flex items-center justify-center hover:bg-accent hover:border-accent transition-all hover:shadow-glow-green"
+              className="w-10 h-10 rounded-full bg-card border border-accent/30 flex items-center justify-center hover:bg-accent hover:border-accent transition-all hover:shadow-soft"
               aria-label="YouTube"
             >
               <Youtube className="w-5 h-5" />
             </a>
             <a 
               href="#" 
-              className="w-10 h-10 rounded-full bg-card border border-primary/30 flex items-center justify-center hover:bg-primary hover:border-primary transition-all hover:shadow-glow-blue"
+              className="w-10 h-10 rounded-full bg-card border border-primary/30 flex items-center justify-center hover:bg-primary hover:border-primary transition-all hover:shadow-soft"
               aria-label="WeChat"
             >
               <MessageSquare className="w-5 h-5" />
