@@ -1,16 +1,21 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Users, Calendar, Lightbulb, Sparkles } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const CommunityC = () => {
+  const { t } = useLanguage();
   return (
     <section className="py-20 md:py-32 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            <span className="text-primary">AI 疯人院</span> 的社群文化
+            <span className="text-primary">{t("AI 疯人院", "AI Madness Lab")}</span> {t("的社群文化", "Community Culture")}
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto">
-            在 AI 疯人院，我们打破传统的师生关系，建立了一个平等、开放、充满创造力的社群文化
+            {t(
+              "在 AI 疯人院，我们打破传统的师生关系，建立了一个平等、开放、充满创造力的社群文化",
+              "At AI Madness Lab, we break traditional teacher-student relationships and build an equal, open, and creative community culture"
+            )}
           </p>
         </div>
 
@@ -20,9 +25,12 @@ const CommunityC = () => {
               <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Users className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-3">互称"院友"</h3>
+              <h3 className="text-xl font-bold mb-3">{t('互称"院友"', 'Fellow Members')}</h3>
               <p className="text-sm text-muted-foreground">
-                在 AI 疯人院，没有"老师"和"学生"之分，大家都是院友。我们一起探索、一起成长，平等交流。
+                {t(
+                  '在 AI 疯人院，没有"老师"和"学生"之分，大家都是院友。我们一起探索、一起成长，平等交流。',
+                  'At AI Madness Lab, there are no "teachers" and "students" - everyone is a fellow member. We explore together, grow together, and communicate equally.'
+                )}
               </p>
             </CardContent>
           </Card>
@@ -32,9 +40,12 @@ const CommunityC = () => {
               <div className="w-16 h-16 rounded-full bg-gradient-warm flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Calendar className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-3">疯狂实验日</h3>
+              <h3 className="text-xl font-bold mb-3">{t("疯狂实验日", "Crazy Experiment Day")}</h3>
               <p className="text-sm text-muted-foreground">
-                每月定期举办院友分享会，展示最新的 AI 实验成果和创意想法。在这里，没有"对错"，只有"敢不敢试"。
+                {t(
+                  '每月定期举办院友分享会，展示最新的 AI 实验成果和创意想法。在这里，没有"对错"，只有"敢不敢试"。',
+                  'Monthly member sharing sessions showcasing the latest AI experiment results and creative ideas. Here, there is no "right or wrong", only "dare to try".'
+                )}
               </p>
             </CardContent>
           </Card>
@@ -44,9 +55,12 @@ const CommunityC = () => {
               <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Lightbulb className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-3">共享共创</h3>
+              <h3 className="text-xl font-bold mb-3">{t("共享共创", "Share & Co-create")}</h3>
               <p className="text-sm text-muted-foreground">
-                分享作品、策略、AI 工具配置，一起做项目、打造 IP
+                {t(
+                  "分享作品、策略、AI 工具配置，一起做项目、打造 IP",
+                  "Share works, strategies, AI tool configurations, work on projects together, and build IPs"
+                )}
               </p>
             </CardContent>
           </Card>
@@ -56,25 +70,27 @@ const CommunityC = () => {
           <div className="p-8 md:p-12 rounded-2xl bg-card border border-accent/20 text-center">
             <Sparkles className="w-12 h-12 text-accent mx-auto mb-6" />
             <h3 className="text-2xl md:text-3xl font-bold mb-4">
-              社群平台
+              {t("社群平台", "Community Platforms")}
             </h3>
             <p className="text-base text-muted-foreground mb-8">
-              我们在多个平台建立了活跃的院友社群，
-              你可以选择最适合自己的方式参与：
+              {t(
+                "我们在多个平台建立了活跃的院友社群，你可以选择最适合自己的方式参与：",
+                "We have established active member communities on multiple platforms, you can choose the most suitable way to participate:"
+              )}
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <div className="px-6 py-3 rounded-full bg-primary/10 border border-primary/30">
-                <span className="text-primary font-semibold">Discord 社群</span>
+                <span className="text-primary font-semibold">{t("Discord 社群", "Discord Community")}</span>
               </div>
               <div className="px-6 py-3 rounded-full bg-accent/10 border border-accent/30">
-                <span className="text-accent font-semibold">Telegram 频道</span>
+                <span className="text-accent font-semibold">{t("Telegram 频道", "Telegram Channel")}</span>
               </div>
               <div className="px-6 py-3 rounded-full bg-primary/10 border border-primary/30">
-                <span className="text-primary font-semibold">微信社群</span>
+                <span className="text-primary font-semibold">{t("微信社群", "WeChat Community")}</span>
               </div>
             </div>
             <p className="text-sm text-muted-foreground mt-8">
-              * 具体链接将在加入后提供
+              {t("* 具体链接将在加入后提供", "* Specific links will be provided after joining")}
             </p>
           </div>
 
