@@ -2,29 +2,24 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Download } from "lucide-react";
 import asylumHero from "@/assets/asylum-hero.jpg";
 import { useLanguage } from "@/contexts/LanguageContext";
-
 const AsylumHero = () => {
-  const { t } = useLanguage();
-  return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
+  const {
+    t
+  } = useLanguage();
+  return <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
       {/* Background with overlay */}
-      <div 
-        className="absolute inset-0 z-0"
-        style={{
-          backgroundImage: `url(${asylumHero})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-        }}
-      >
+      <div className="absolute inset-0 z-0" style={{
+      backgroundImage: `url(${asylumHero})`,
+      backgroundSize: 'cover',
+      backgroundPosition: 'center'
+    }}>
         <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/85 to-background" />
       </div>
 
       {/* Content */}
       <div className="container relative z-10 px-4 py-20 mx-auto text-center">
         <div className="mb-6">
-          <span className="inline-block px-4 py-2 text-sm font-bold tracking-wider uppercase rounded-full bg-primary/10 text-primary border border-primary/30 shadow-soft animate-pulse">
-            {t("Welcome to 2049", "Welcome to 2049")}
-          </span>
+          
         </div>
         
         <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-6xl lg:text-7xl">
@@ -39,10 +34,7 @@ const AsylumHero = () => {
         </p>
         
         <p className="max-w-3xl mx-auto mb-10 text-base md:text-lg text-muted-foreground leading-relaxed">
-          {t(
-            "我们不是教你 AI 工具，我们训练你成为 2049 年仍然有优势的增强型人类。",
-            "We don't teach you AI tools, we train you to become enhanced humans who thrive in 2049."
-          )}
+          {t("我们不是教你 AI 工具，我们训练你成为 2049 年仍然有优势的增强型人类。", "We don't teach you AI tools, we train you to become enhanced humans who thrive in 2049.")}
         </p>
         
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row mb-16">
@@ -83,8 +75,6 @@ const AsylumHero = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default AsylumHero;
