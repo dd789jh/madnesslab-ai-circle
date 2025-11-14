@@ -118,11 +118,11 @@ const CommunityC = () => {
                     <span className="text-blue-600 font-semibold">{t("在线客服", "Live Chat")}</span>
                   </a>
                   <a 
-                    href="mailto:support@madnesslab.com" 
+                    href="mailto:support@madnesslab.ai" 
                     className="flex items-center gap-2 px-6 py-3 rounded-full bg-purple-500/10 border border-purple-500/30 hover:bg-purple-500/20 transition-colors"
                   >
                     <Mail className="w-5 h-5 text-purple-600" />
-                    <span className="text-purple-600 font-semibold">support@madnesslab.com</span>
+                    <span className="text-purple-600 font-semibold">support@madnesslab.ai</span>
                   </a>
                 </div>
               </div>
