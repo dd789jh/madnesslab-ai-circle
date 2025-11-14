@@ -1,43 +1,60 @@
 import { Gift, Workflow, Users, Rocket, TrendingUp } from "lucide-react";
-
-const benefits = [
-  {
-    icon: Workflow,
-    title: "系统化 AI 训练",
-    description: "完整的 AI 学习路径，从入门到精通，配合实战项目和院友社群支持"
-  },
-  {
-    icon: Gift,
-    title: "可复制的工作流与模板",
-    description: "获取经过验证的 AI 工具配置、提示词模板、自动化脚本，拿来即用。"
-  },
-  {
-    icon: Users,
-    title: "真实陪跑的社群",
-    description: "加入活跃的院友社群，与志同道合的伙伴一起成长、分享和协作"
-  },
-  {
-    icon: Rocket,
-    title: "内容共创机会",
-    description: "与院友一起做项目、打造 IP、实现商业化，不只是学习者，更是创造者。"
-  },
-  {
-    icon: TrendingUp,
-    title: "面向 2049 的长期成长路径",
-    description: "不只是解决当下问题，而是建立持续进化的能力，始终保持未来优势。"
-  }
-];
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const MemberBenefits = () => {
+  const { t } = useLanguage();
+
+  const benefits = [
+    {
+      icon: Workflow,
+      title: t("系统化 AI 训练", "Systematic AI Training"),
+      description: t(
+        "完整的 AI 学习路径，从入门到精通，配合实战项目和院友社群支持",
+        "Complete AI learning path from beginner to expert, with practical projects and fellow community support"
+      )
+    },
+    {
+      icon: Gift,
+      title: t("可复制的工作流与模板", "Replicable Workflows & Templates"),
+      description: t(
+        "获取经过验证的 AI 工具配置、提示词模板、自动化脚本，拿来即用。",
+        "Get verified AI tool configs, prompt templates, automation scripts - ready to use."
+      )
+    },
+    {
+      icon: Users,
+      title: t("真实陪跑的社群", "Real Peer Support Community"),
+      description: t(
+        "加入活跃的院友社群，与志同道合的伙伴一起成长、分享和协作",
+        "Join active fellow community to grow, share and collaborate with like-minded partners"
+      )
+    },
+    {
+      icon: Rocket,
+      title: t("内容共创机会", "Co-creation Opportunities"),
+      description: t(
+        "与院友一起做项目、打造 IP、实现商业化，不只是学习者，更是创造者。",
+        "Build projects, create IP, achieve commercialization with fellows - not just learners, but creators."
+      )
+    },
+    {
+      icon: TrendingUp,
+      title: t("面向 2049 的长期成长路径", "Long-term Growth Path to 2049"),
+      description: t(
+        "不只是解决当下问题，而是建立持续进化的能力，始终保持未来优势。",
+        "Not just solving current problems, but building continuous evolution capabilities for future advantages."
+      )
+    }
+  ];
   return (
     <section className="py-20 md:py-32 bg-background">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            成为<span className="text-accent">院友</span>，你将获得
+            {t("成为", "Become a ")}<span className="text-accent">{t("院友", "Fellow")}</span>{t("，你将获得", ", You Will Get")}
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            这不只是一个学习平台，更是一个<span className="text-primary font-semibold">成长生态</span>
+            {t("这不只是一个学习平台，更是一个", "This is not just a learning platform, but a ")}<span className="text-primary font-semibold">{t("成长生态", "growth ecosystem")}</span>
           </p>
         </div>
 
@@ -65,11 +82,13 @@ const MemberBenefits = () => {
               <Gift className="w-7 h-7 text-white" />
             </div>
             <h3 className="text-xl font-bold mb-3 text-accent">
-              + 更多隐藏福利
+              {t("+ 更多隐藏福利", "+ More Hidden Benefits")}
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              定期的线下活动、行业大咖分享、独家资源对接、商业合作机会...
-              这些都是院友专属的"疯狂红利"。
+              {t(
+                "定期的线下活动、行业大咖分享、独家资源对接、商业合作机会...这些都是院友专属的疯狂红利。",
+                "Regular offline events, industry expert sharing, exclusive resource connections, business collaboration opportunities... these are fellow-exclusive madness dividends."
+              )}
             </p>
           </div>
         </div>
@@ -77,11 +96,13 @@ const MemberBenefits = () => {
         <div className="max-w-4xl mx-auto text-center">
           <div className="p-8 md:p-10 rounded-2xl bg-card border border-primary/20">
             <p className="text-lg md:text-xl font-semibold text-foreground mb-4">
-              💡 重要提示
+              {t("💡 重要提示", "💡 Important Note")}
             </p>
             <p className="text-base text-muted-foreground">
-              AI 疯人院不是速成班，而是一个长期成长型社群。
-              我们拒绝"课程思维"，拥抱"院友文化"。
+              {t(
+                "AI 疯人院不是速成班，而是一个长期成长型社群。我们拒绝课程思维，拥抱院友文化。",
+                "AI Madness Lab is not a quick-fix bootcamp, but a long-term growth community. We reject course mindset and embrace fellow culture."
+              )}
             </p>
           </div>
         </div>

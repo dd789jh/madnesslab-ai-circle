@@ -1,45 +1,61 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Thermometer } from "lucide-react";
-
-const levels = [
-  {
-    level: "轻度疯",
-    badge: "Level 1",
-    color: "text-accent",
-    description: "刚开始接触 AI，想系统入门",
-    details: "你感受到了 AI 的强大，但还不知道如何系统化地应用。你需要的是一套完整的入门路径，帮你快速建立 AI 思维。"
-  },
-  {
-    level: "中度疯",
-    badge: "Level 2", 
-    color: "text-primary",
-    description: "已经用 AI 产出内容或赚钱，想放大效应",
-    details: "你已经尝到了 AI 的甜头，做出了一些成果。但你知道这只是冰山一角，你想要把这种效应放大 10 倍、100 倍。"
-  },
-  {
-    level: "重度疯",
-    badge: "Level 3",
-    color: "text-accent",
-    description: "希望用 AI 重构人生与事业的人",
-    details: "你不满足于小打小闹，你想要彻底用 AI 重构自己的事业模式、收入结构、甚至人生轨迹。你准备好全力以赴了。"
-  }
-];
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const MadnessLevels = () => {
+  const { t } = useLanguage();
+
+  const levels = [
+    {
+      level: t("轻度疯", "Mild Madness"),
+      badge: "Level 1",
+      color: "text-accent",
+      description: t("刚开始接触 AI，想系统入门", "New to AI, seeking systematic introduction"),
+      details: t(
+        "你感受到了 AI 的强大，但还不知道如何系统化地应用。你需要的是一套完整的入门路径，帮你快速建立 AI 思维。",
+        "You've felt AI's power but don't know how to apply it systematically. You need a complete entry path to quickly build AI thinking."
+      )
+    },
+    {
+      level: t("中度疯", "Moderate Madness"),
+      badge: "Level 2", 
+      color: "text-primary",
+      description: t("已经用 AI 产出内容或赚钱，想放大效应", "Already using AI for content/income, want to amplify"),
+      details: t(
+        "你已经尝到了 AI 的甜头，做出了一些成果。但你知道这只是冰山一角，你想要把这种效应放大 10 倍、100 倍。",
+        "You've tasted AI's benefits and achieved some results. But you know this is just the tip of the iceberg, you want to amplify this 10x, 100x."
+      )
+    },
+    {
+      level: t("重度疯", "Extreme Madness"),
+      badge: "Level 3",
+      color: "text-accent",
+      description: t("希望用 AI 重构人生与事业的人", "Want to restructure life and career with AI"),
+      details: t(
+        "你不满足于小打小闹，你想要彻底用 AI 重构自己的事业模式、收入结构、甚至人生轨迹。你准备好全力以赴了。",
+        "You're not satisfied with small wins. You want to completely restructure your business model, income structure, and even life trajectory with AI. You're ready to go all in."
+      )
+    }
+  ];
   return (
     <section className="py-20 md:py-32 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary/10 border border-primary/30 mb-6">
             <Thermometer className="w-5 h-5 text-primary" />
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Madness Levels</span>
+            <span className="text-sm font-semibold text-primary uppercase tracking-wider">
+              {t("疯度等级", "Madness Levels")}
+            </span>
           </div>
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            疯度等级：从轻度到<span className="text-accent">重度疯</span>
+            {t("疯度等级：从轻度到", "Madness Levels: From Mild to ")}<span className="text-accent">{t("重度疯", "Extreme")}</span>
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            不同的疯度，对应不同的成长阶段。找到你的位置，开始你的进化之旅。
+            {t(
+              "不同的疯度，对应不同的成长阶段。找到你的位置，开始你的进化之旅。",
+              "Different madness levels correspond to different growth stages. Find your position and start your evolution journey."
+            )}
           </p>
         </div>
 
@@ -78,7 +94,7 @@ const MadnessLevels = () => {
 
         <div className="mt-16 text-center">
           <p className="text-lg text-muted-foreground">
-            无论你在哪个阶段，<span className="text-primary font-semibold">AI 疯人院</span>都有适合你的训练计划
+            {t("无论你在哪个阶段，", "No matter what stage you're at, ")}<span className="text-primary font-semibold">{t("AI 疯人院", "AI Madness Lab")}</span>{t("都有适合你的训练计划", " has a training plan for you")}
           </p>
         </div>
       </div>
