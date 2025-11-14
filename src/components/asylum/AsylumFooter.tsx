@@ -9,11 +9,11 @@ const AsylumFooter = () => {
           <div className="text-center mb-12">
             <h3 className="text-3xl md:text-4xl font-bold mb-4">
               <span className="bg-gradient-primary bg-clip-text text-transparent">
-                AI 疯人院
+                AI 疯实验室
               </span>
             </h3>
             <p className="text-sm md:text-base text-accent font-semibold mb-2">
-              AI Asylum · 2049
+              AI Madness Lab · 2049
             </p>
             <p className="text-base md:text-lg text-muted-foreground italic max-w-2xl mx-auto">
               "我们不是为了适应世界，而是为了升级世界。"
@@ -69,8 +69,8 @@ const AsylumFooter = () => {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-center justify-center md:justify-start gap-2">
                   <Mail className="w-4 h-4" />
-                  <a href="mailto:hello@aiasylum.com" className="hover:text-primary transition-colors">
-                    hello@aiasylum.com
+                  <a href="mailto:hello@aimadnesslab.com" className="hover:text-primary transition-colors">
+                    hello@aimadnesslab.com
                   </a>
                 </li>
               </ul>
@@ -105,7 +105,7 @@ const AsylumFooter = () => {
           {/* Copyright */}
           <div className="pt-8 border-t border-border/50 text-center">
             <p className="text-sm text-muted-foreground">
-              © 2024 AI 疯人院 AI Asylum 2049. All rights reserved.
+              © 2024 AI 疯实验室 AI Madness Lab 2049. All rights reserved.
             </p>
             <p className="text-xs text-muted-foreground/70 mt-2">
               疯狂，是未来的资格。
