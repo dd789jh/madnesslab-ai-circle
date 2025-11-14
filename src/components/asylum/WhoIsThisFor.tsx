@@ -1,21 +1,61 @@
-import { Check } from "lucide-react";
+import { Check, TrendingUp, Zap, Sparkles, Target, Brain } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const WhoIsThisFor = () => {
   const { t, language } = useLanguage();
 
   const targetAudience = language === "zh" ? [
-    "想用 AI 提升收入的创业者和自由职业者",
-    "想用 AI 做自动化、减少重复劳动的职场人",
-    "想打造个人 IP / 自媒体的内容创作者",
-    "对未来有点焦虑，但愿意主动改变的行动派",
-    "身边的人觉得你对 AI 有点太上头的疯子"
+    {
+      text: "想用 AI 提升收入的创业者和自由职业者",
+      icon: TrendingUp,
+      color: "text-green-500"
+    },
+    {
+      text: "想用 AI 做自动化、减少重复劳动的职场人",
+      icon: Zap,
+      color: "text-yellow-500"
+    },
+    {
+      text: "想打造个人 IP / 自媒体的内容创作者",
+      icon: Sparkles,
+      color: "text-purple-500"
+    },
+    {
+      text: "对未来有点焦虑，但愿意主动改变的行动派",
+      icon: Target,
+      color: "text-blue-500"
+    },
+    {
+      text: "身边的人觉得你对 AI 有点太上头的疯子",
+      icon: Brain,
+      color: "text-pink-500"
+    }
   ] : [
-    "Entrepreneurs and freelancers who want to boost income with AI",
-    "Professionals who want AI automation to reduce repetitive work",
-    "Content creators who want to build personal brand / media",
-    "Action-takers who feel anxious about the future but willing to change",
-    "The crazy ones who friends think are too obsessed with AI"
+    {
+      text: "Entrepreneurs and freelancers who want to boost income with AI",
+      icon: TrendingUp,
+      color: "text-green-500"
+    },
+    {
+      text: "Professionals who want AI automation to reduce repetitive work",
+      icon: Zap,
+      color: "text-yellow-500"
+    },
+    {
+      text: "Content creators who want to build personal brand / media",
+      icon: Sparkles,
+      color: "text-purple-500"
+    },
+    {
+      text: "Action-takers who feel anxious about the future but willing to change",
+      icon: Target,
+      color: "text-blue-500"
+    },
+    {
+      text: "The crazy ones who friends think are too obsessed with AI",
+      icon: Brain,
+      color: "text-pink-500"
+    }
   ];
   return (
     <section className="py-20 md:py-32 bg-gradient-hero">
@@ -31,19 +71,29 @@ const WhoIsThisFor = () => {
           </div>
 
           <div className="space-y-4 mb-12">
-            {targetAudience.map((item, index) => (
-              <div 
-                key={index}
-                className="flex items-start gap-4 p-6 rounded-xl bg-card/50 border border-border hover:border-primary/50 transition-all hover:shadow-medium backdrop-blur-sm"
-              >
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center shadow-soft">
-                  <Check className="w-4 h-4 text-white" />
+            {targetAudience.map((item, index) => {
+              const IconComponent = item.icon;
+              return (
+                <div 
+                  key={index}
+                  className="flex items-start gap-4 p-6 rounded-xl bg-card/50 border border-border hover:border-primary/50 transition-all hover:shadow-medium backdrop-blur-sm group"
+                >
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-primary/10 flex items-center justify-center shadow-soft group-hover:scale-110 transition-transform">
+                    <IconComponent className={`w-6 h-6 ${item.color}`} />
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex items-start gap-3">
+                      <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center shadow-soft mt-1">
+                        <Check className="w-4 h-4 text-white" />
+                      </div>
+                      <p className="text-base md:text-lg text-foreground flex-1">
+                        {item.text}
+                      </p>
+                    </div>
+                  </div>
                 </div>
-                <p className="text-base md:text-lg text-foreground flex-1">
-                  {item}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
 
           <div className="p-8 md:p-12 rounded-2xl bg-card border border-accent/30 text-center mb-8">
