@@ -1,3 +1,4 @@
+import Navigation from "@/components/Navigation";
 import AsylumHero from "@/components/asylum/AsylumHero";
 import AboutAsylum from "@/components/asylum/AboutAsylum";
 import Mission2049 from "@/components/asylum/Mission2049";
@@ -12,15 +13,34 @@ import AsylumFooter from "@/components/asylum/AsylumFooter";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
-      <AsylumHero />
-      <AboutAsylum />
-      <Mission2049 />
-      <MadnessLevels />
-      <CrazyPrograms />
-      <WhoIsThisFor />
-      <MemberBenefits />
-      <CommunityCulture />
-      <AsylumCTA />
+      <Navigation />
+      <div id="hero">
+        <AsylumHero />
+      </div>
+      <div id="about">
+        <AboutAsylum />
+      </div>
+      <div id="mission">
+        <Mission2049 />
+      </div>
+      <div id="levels">
+        <MadnessLevels />
+      </div>
+      <div id="programs">
+        <CrazyPrograms />
+      </div>
+      <div id="who">
+        <WhoIsThisFor />
+      </div>
+      <div id="benefits">
+        <MemberBenefits />
+      </div>
+      <div id="culture">
+        <CommunityCulture />
+      </div>
+      <div id="cta">
+        <AsylumCTA />
+      </div>
       <AsylumFooter />
     </div>
   );
