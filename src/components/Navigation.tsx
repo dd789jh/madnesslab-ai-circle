@@ -5,24 +5,26 @@ import { useLanguage } from "@/contexts/LanguageContext";
 
 const navItems = {
   zh: [
-    { label: "首页", href: "#hero" },
-    { label: "关于我们", href: "#about" },
-    { label: "2049 使命", href: "#mission" },
-    { label: "疯度等级", href: "#levels" },
-    { label: "疯学课程", href: "#programs" },
-    { label: "适合人群", href: "#who" },
-    { label: "成员福利", href: "#benefits" },
-    { label: "社群文化", href: "#culture" },
+    { label: "首页", href: "#hero", isExternal: false },
+    { label: "关于我们", href: "#about", isExternal: false },
+    { label: "2049 使命", href: "#mission", isExternal: false },
+    { label: "疯度等级", href: "#levels", isExternal: false },
+    { label: "疯学课程", href: "#programs", isExternal: false },
+    { label: "课程时间", href: "/courses", isExternal: true },
+    { label: "适合人群", href: "#who", isExternal: false },
+    { label: "成员福利", href: "#benefits", isExternal: false },
+    { label: "社群文化", href: "#culture", isExternal: false },
   ],
   en: [
-    { label: "Home", href: "#hero" },
-    { label: "About", href: "#about" },
-    { label: "Mission 2049", href: "#mission" },
-    { label: "Madness Levels", href: "#levels" },
-    { label: "Programs", href: "#programs" },
-    { label: "Who's This For", href: "#who" },
-    { label: "Benefits", href: "#benefits" },
-    { label: "Community", href: "#culture" },
+    { label: "Home", href: "#hero", isExternal: false },
+    { label: "About", href: "#about", isExternal: false },
+    { label: "Mission 2049", href: "#mission", isExternal: false },
+    { label: "Madness Levels", href: "#levels", isExternal: false },
+    { label: "Programs", href: "#programs", isExternal: false },
+    { label: "Schedule", href: "/courses", isExternal: true },
+    { label: "Who's This For", href: "#who", isExternal: false },
+    { label: "Benefits", href: "#benefits", isExternal: false },
+    { label: "Community", href: "#culture", isExternal: false },
   ],
 };
 
@@ -42,11 +44,15 @@ const Navigation = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-      setIsMobileMenuOpen(false);
+  const handleNavClick = (href: string, isExternal: boolean) => {
+    if (isExternal) {
+      window.location.href = href;
+    } else {
+      const element = document.querySelector(href);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
+        setIsMobileMenuOpen(false);
+      }
     }
   };
 
@@ -63,7 +69,7 @@ const Navigation = () => {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <button
-              onClick={() => scrollToSection("#hero")}
+              onClick={() => handleNavClick("#hero", false)}
               className="text-xl font-bold bg-gradient-primary bg-clip-text text-transparent hover:opacity-80 transition-opacity"
             >
               {t("AI 疯人院", "AI Madness Lab")}
@@ -74,7 +80,7 @@ const Navigation = () => {
               {currentNavItems.map((item) => (
                 <button
                   key={item.href}
-                  onClick={() => scrollToSection(item.href)}
+                  onClick={() => handleNavClick(item.href, item.isExternal)}
                   className="px-4 py-2 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-primary/10 rounded-lg transition-all"
                 >
                   {item.label}
@@ -90,7 +96,7 @@ const Navigation = () => {
               <Button
                 size="sm"
                 className="ml-4"
-                onClick={() => scrollToSection("#cta")}
+                onClick={() => handleNavClick("#cta", false)}
               >
                 {t("加入疯人院", "Join the Lab")}
               </Button>
@@ -124,7 +130,7 @@ const Navigation = () => {
                 {currentNavItems.map((item) => (
                   <button
                     key={item.href}
-                    onClick={() => scrollToSection(item.href)}
+                    onClick={() => handleNavClick(item.href, item.isExternal)}
                     className="px-4 py-3 text-left text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-primary/10 rounded-lg transition-all"
                   >
                     {item.label}
@@ -139,7 +145,7 @@ const Navigation = () => {
                 </button>
                 <Button
                   className="mt-4"
-                  onClick={() => scrollToSection("#cta")}
+                  onClick={() => handleNavClick("#cta", false)}
                 >
                   {t("加入疯人院", "Join the Lab")}
                 </Button>
