@@ -1,6 +1,8 @@
 import { Mail, MessageSquare, Youtube, Twitter } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const AsylumFooter = () => {
+  const { t } = useLanguage();
   return (
     <footer className="py-16 bg-gradient-hero border-t border-border">
       <div className="container px-4 mx-auto">
@@ -16,56 +18,56 @@ const AsylumFooter = () => {
               AI Madness Lab · 2049
             </p>
             <p className="text-base md:text-lg text-muted-foreground italic max-w-2xl mx-auto">
-              "我们不是为了适应世界，而是为了升级世界。"
+              {t('"我们不是为了适应世界，而是为了升级世界。"', '"We are not here to adapt to the world, but to upgrade the world."')}
             </p>
           </div>
 
           {/* Links */}
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             <div className="text-center md:text-left">
-              <h4 className="font-semibold mb-4 text-primary">关于我们</h4>
+              <h4 className="font-semibold mb-4 text-primary">{t("关于我们", "About Us")}</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li>
                   <a href="#about" className="hover:text-primary transition-colors">
-                    品牌故事
+                    {t("品牌故事", "Brand Story")}
                   </a>
                 </li>
                 <li>
                   <a href="#mission" className="hover:text-primary transition-colors">
-                    使命愿景
+                    {t("使命愿景", "Mission & Vision")}
                   </a>
                 </li>
                 <li>
                   <a href="#community" className="hover:text-primary transition-colors">
-                    社群文化
+                    {t("社群文化", "Community Culture")}
                   </a>
                 </li>
               </ul>
             </div>
 
             <div className="text-center md:text-left">
-              <h4 className="font-semibold mb-4 text-accent">学习资源</h4>
+              <h4 className="font-semibold mb-4 text-accent">{t("学习资源", "Learning Resources")}</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li>
                   <a href="#programs" className="hover:text-accent transition-colors">
-                    五大疯学
+                    {t("五大疯学", "Five Madness Programs")}
                   </a>
                 </li>
                 <li>
                   <a href="#levels" className="hover:text-accent transition-colors">
-                    疯度等级
+                    {t("疯度等级", "Madness Levels")}
                   </a>
                 </li>
                 <li>
                   <a href="#benefits" className="hover:text-accent transition-colors">
-                    会员福利
+                    {t("会员福利", "Member Benefits")}
                   </a>
                 </li>
               </ul>
             </div>
 
             <div className="text-center md:text-left">
-              <h4 className="font-semibold mb-4 text-primary">联系方式</h4>
+              <h4 className="font-semibold mb-4 text-primary">{t("联系方式", "Contact")}</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-center justify-center md:justify-start gap-2">
                   <Mail className="w-4 h-4" />
@@ -108,7 +110,7 @@ const AsylumFooter = () => {
               © 2025 AI 疯人院 AI Madness Lab 2049. All rights reserved.
             </p>
             <p className="text-xs text-muted-foreground/70 mt-2">
-              疯狂，是未来的资格。
+              {t("疯狂，是未来的资格。", "Madness is the qualification for the future.")}
             </p>
           </div>
         </div>

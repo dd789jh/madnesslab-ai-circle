@@ -1,41 +1,46 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ArrowRight, Calendar } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const AsylumCTA = () => {
+  const { t } = useLanguage();
   return (
     <section className="py-20 md:py-32 bg-background">
       <div className="container px-4 mx-auto">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
-            准备好加入 <span className="text-primary">AI 疯人院</span> 了吗？
+            {t("准备好加入", "Ready to Join")} <span className="text-primary">{t("AI 疯人院", "AI Madness Lab")}</span> {t("了吗？", "?")}
           </h2>
             <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-              不要等到 2049 才开始行动，现在就加入我们，提前建立未来优势
+              {t(
+                "不要等到 2049 才开始行动，现在就加入我们，提前建立未来优势",
+                "Don't wait until 2049 to take action, join us now and build future advantages in advance"
+              )}
             </p>
           </div>
 
           <div className="p-8 md:p-12 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium mb-12">
             <div className="max-w-xl mx-auto">
               <h3 className="text-xl md:text-2xl font-bold text-center mb-8">
-                <span className="text-primary">立即申请</span> 加入 AI 疯人院
+                <span className="text-primary">{t("立即申请", "Apply Now")}</span> {t("加入 AI 疯人院", "to Join AI Madness Lab")}
               </h3>
               
               <div className="space-y-4 mb-8">
                 <Input 
                   type="text" 
-                  placeholder="你的名字"
+                  placeholder={t("你的名字", "Your Name")}
                   className="h-12 text-base"
                 />
                 <Input 
                   type="email" 
-                  placeholder="你的邮箱"
+                  placeholder={t("你的邮箱", "Your Email")}
                   className="h-12 text-base"
                 />
                 <Input 
                   type="tel" 
-                  placeholder="你的微信号（可选）"
+                  placeholder={t("你的微信号（可选）", "Your WeChat ID (Optional)")}
                   className="h-12 text-base"
                 />
               </div>
@@ -44,7 +49,7 @@ const AsylumCTA = () => {
                 size="lg" 
                 className="w-full group shadow-medium text-base font-semibold h-12"
               >
-                申请入院
+                {t("申请入院", "Apply to Join")}
                 <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
               </Button>
 
@@ -55,7 +60,7 @@ const AsylumCTA = () => {
                   className="border-accent text-accent hover:bg-accent hover:text-accent-foreground"
                 >
                   <Calendar className="w-4 h-4 mr-2" />
-                  预约免费说明会
+                  {t("预约免费说明会", "Schedule Free Info Session")}
                 </Button>
               </div>
             </div>
@@ -67,9 +72,9 @@ const AsylumCTA = () => {
               <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 1
               </div>
-              <h4 className="font-semibold mb-2">提交申请</h4>
+              <h4 className="font-semibold mb-2">{t("提交申请", "Submit Application")}</h4>
               <p className="text-sm text-muted-foreground">
-                填写基本信息，告诉我们你的需求
+                {t("填写基本信息，告诉我们你的需求", "Fill in basic information and tell us your needs")}
               </p>
             </div>
 
@@ -77,9 +82,9 @@ const AsylumCTA = () => {
               <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 2
               </div>
-              <h4 className="font-semibold mb-2">初步沟通</h4>
+              <h4 className="font-semibold mb-2">{t("初步沟通", "Initial Communication")}</h4>
               <p className="text-sm text-muted-foreground">
-                我们会联系你，了解你的目标和期待
+                {t("我们会联系你，了解你的目标和期待", "We will contact you to understand your goals and expectations")}
               </p>
             </div>
 
@@ -87,9 +92,9 @@ const AsylumCTA = () => {
               <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 3
               </div>
-              <h4 className="font-semibold mb-2">正式入院</h4>
+              <h4 className="font-semibold mb-2">{t("正式入院", "Formal Admission")}</h4>
               <p className="text-sm text-muted-foreground">
-                成为院友，开启你的 AI 增强之旅
+                {t("成为院友，开启你的 AI 增强之旅", "Become a fellow member and start your AI-enhanced journey")}
               </p>
             </div>
           </div>
@@ -97,12 +102,18 @@ const AsylumCTA = () => {
           {/* Reassurance */}
           <div className="p-8 rounded-2xl bg-card/50 border border-accent/20 text-center backdrop-blur-sm">
             <p className="text-base md:text-lg text-foreground mb-4">
-              <span className="text-accent font-bold">这是一个成长型社群，不是收割型课程</span>
+              <span className="text-accent font-bold">{t("这是一个成长型社群，不是收割型课程", "This is a growth-oriented community, not an exploitative course")}</span>
             </p>
             <p className="text-sm text-muted-foreground">
-              我们相信长期主义，致力于帮助每个院友建立持续进化的能力。
+              {t(
+                "我们相信长期主义，致力于帮助每个院友建立持续进化的能力。",
+                "We believe in long-termism and are committed to helping every member build the ability to continuously evolve."
+              )}
               <br className="hidden md:block" />
-              在这里，你不只是消费者，更是共创者和受益者。
+              {t(
+                "在这里，你不只是消费者，更是共创者和受益者。",
+                "Here, you are not just a consumer, but also a co-creator and beneficiary."
+              )}
             </p>
           </div>
         </div>
