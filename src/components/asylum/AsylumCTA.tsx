@@ -21,7 +21,7 @@ const AsylumCTA = () => {
           <div className="p-8 md:p-12 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium mb-12">
             <div className="max-w-xl mx-auto">
               <h3 className="text-xl md:text-2xl font-bold text-center mb-8">
-                <span className="text-primary">立即申请</span> 加入 AI 疯人院
+                <span className="text-primary">立即申请</span> 加入 AI 疯实验室
               </h3>
               
               <div className="space-y-4 mb-8">
@@ -46,7 +46,7 @@ const AsylumCTA = () => {
                 size="lg" 
                 className="w-full group shadow-medium text-base font-semibold h-12"
               >
-                申请加入 AI 疯人院
+                申请加入 AI 疯实验室
                 <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
               </Button>
 
@@ -89,7 +89,7 @@ const AsylumCTA = () => {
               <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 3
               </div>
-              <h4 className="font-semibold mb-2">正式入院</h4>
+              <h4 className="font-semibold mb-2">正式加入</h4>
               <p className="text-sm text-muted-foreground">
                 加入社群，开始你的 2049 进化之旅
               </p>
@@ -102,7 +102,7 @@ const AsylumCTA = () => {
               <span className="text-accent font-bold">这是一个成长型社群，不是收割型课程</span>
             </p>
             <p className="text-sm text-muted-foreground">
-              我们相信长期主义，致力于帮助每个院友建立持续进化的能力。
+              我们相信长期主义，致力于帮助每个研究员建立持续进化的能力。
               <br className="hidden md:block" />
               在这里，你不只是消费者，更是共创者和受益者。
             </p>

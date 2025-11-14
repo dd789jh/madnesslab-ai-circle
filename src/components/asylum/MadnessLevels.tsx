@@ -78,7 +78,7 @@ const MadnessLevels = () => {
 
         <div className="mt-16 text-center">
           <p className="text-lg text-muted-foreground">
-            无论你在哪个阶段，AI 疯人院都有<span className="text-primary font-semibold">适合你的训练计划</span>
+            无论你在哪个阶段，AI 疯实验室都有<span className="text-primary font-semibold">适合你的训练计划</span>
           </p>
         </div>
       </div>

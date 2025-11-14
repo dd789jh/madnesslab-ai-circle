@@ -14,12 +14,12 @@ const benefits = [
   {
     icon: Users,
     title: "真实陪跑的社群",
-    description: "不是冷冰冰的录播课程，而是活跃的院友社群，随时交流、答疑、共创。"
+    description: "不是冷冰冰的录播课程，而是活跃的研究员社群，随时交流、答疑、共创。"
   },
   {
     icon: Rocket,
     title: "内容共创机会",
-    description: "与院友一起做项目、打造 IP、实现商业化，不只是学习者，更是创造者。"
+    description: "与研究员一起做项目、打造 IP、实现商业化，不只是学习者，更是创造者。"
   },
   {
     icon: TrendingUp,
@@ -34,7 +34,7 @@ const MemberBenefits = () => {
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            成为<span className="text-accent">院友</span>，你将收获：
+            成为<span className="text-accent">研究员</span>，你将收获：
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             这不只是一个学习平台，更是一个<span className="text-primary font-semibold">成长生态</span>
@@ -69,7 +69,7 @@ const MemberBenefits = () => {
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
               定期的线下活动、行业大咖分享、独家资源对接、商业合作机会...
-              这些都是院友专属的"疯狂红利"。
+              这些都是研究员专属的"疯狂红利"。
             </p>
           </div>
         </div>
@@ -80,9 +80,9 @@ const MemberBenefits = () => {
               💡 重要提示
             </p>
             <p className="text-base text-muted-foreground">
-              AI 疯人院不是<span className="text-destructive font-semibold">收割型课程</span>，
+              AI 疯实验室不是<span className="text-destructive font-semibold">收割型课程</span>，
               而是<span className="text-primary font-semibold">成长型社群</span>。
-              我们相信长期主义，陪伴每个院友持续进化，共同走向 2049。
+              我们相信长期主义，陪伴每个研究员持续进化，共同走向 2049。
             </p>
           </div>
         </div>

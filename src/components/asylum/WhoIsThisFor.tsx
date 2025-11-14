@@ -15,7 +15,7 @@ const WhoIsThisFor = () => {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-5xl font-bold mb-6">
-              谁适合加入 <span className="text-primary">AI 疯人院</span>？
+              谁适合加入 <span className="text-primary">AI 疯实验室</span>？
             </h2>
             <p className="text-base md:text-lg text-muted-foreground">
               如果你符合以下任何一条，这里就是为你准备的
@@ -46,8 +46,8 @@ const WhoIsThisFor = () => {
               恭喜你，你可能已经是一个"未来人类"了。
             </p>
             <p className="text-foreground/90">
-              AI 疯人院就是你的<span className="text-primary font-semibold">精神家园</span>，
-              在这里，没有人会觉得你疯，因为大家都在用行动塑造未来。
+            AI 疯实验室就是你的<span className="text-primary font-semibold">精神家园</span>，
+            在这里，没有人会觉得你疯，因为大家都在用行动塑造未来。
             </p>
           </div>
         </div>
