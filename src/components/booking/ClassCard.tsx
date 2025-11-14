@@ -89,7 +89,6 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
           </Button>
         </div>
       </div>
-      </div>
     </Card>
   );
 };
