@@ -52,13 +52,13 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
                 {language === 'zh' ? classData.title : classData.titleEn}
               </h3>
               {classData.logos && classData.logos.length > 0 && (
-                <div className="flex items-center gap-2 px-2 py-1 bg-background/50 rounded-md border">
+                <div className="flex items-center gap-2.5 px-3 py-1.5 bg-background/50 rounded-md border">
                   {classData.logos.map((logo, index) => (
                     <img 
                       key={index}
                       src={logo} 
                       alt="Tool logo" 
-                      className="h-8 w-auto object-contain" 
+                      className="h-10 w-auto object-contain" 
                     />
                   ))}
                 </div>
