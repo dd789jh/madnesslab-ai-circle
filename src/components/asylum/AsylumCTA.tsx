@@ -93,7 +93,6 @@ const AsylumCTA = () => {
               </p>
             </div>
           </div>
-          </div>
 
           {/* Reassurance */}
           <div className="p-8 rounded-2xl bg-card/50 border border-accent/20 text-center backdrop-blur-sm">
@@ -101,7 +100,7 @@ const AsylumCTA = () => {
               <span className="text-accent font-bold">这是一个成长型社群，不是收割型课程</span>
             </p>
             <p className="text-sm text-muted-foreground">
-              我们相信长期主义，致力于帮助每个研究员建立持续进化的能力。
+              我们相信长期主义，致力于帮助每个院友建立持续进化的能力。
               <br className="hidden md:block" />
               在这里，你不只是消费者，更是共创者和受益者。
             </p>
