@@ -15,6 +15,11 @@ export interface Class {
   remainingSlots: number;
   image?: string;
   logos?: string[]; // Tool/platform logos to display
+  tags?: {
+    label: string;
+    labelEn: string;
+    variant?: 'default' | 'secondary' | 'destructive' | 'outline';
+  }[];
 }
 
 export interface Booking {

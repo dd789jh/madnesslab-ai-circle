@@ -27,12 +27,21 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
   return (
     <Card className="overflow-hidden hover:shadow-lg transition-shadow">
       {classData.image && (
-        <div className="aspect-video w-full overflow-hidden">
+        <div className="aspect-video w-full overflow-hidden relative">
           <img 
             src={classData.image} 
             alt={language === 'zh' ? classData.title : classData.titleEn}
             className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
           />
+          {classData.tags && classData.tags.length > 0 && (
+            <div className="absolute top-3 left-3 flex gap-2 flex-wrap">
+              {classData.tags.map((tag, index) => (
+                <Badge key={index} variant={tag.variant || 'default'} className="shadow-md">
+                  {language === 'zh' ? tag.label : tag.labelEn}
+                </Badge>
+              ))}
+            </div>
+          )}
         </div>
       )}
       <div className="p-6 space-y-4">
