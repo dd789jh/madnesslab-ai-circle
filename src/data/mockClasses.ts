@@ -5,6 +5,10 @@ import chatgptAdvancedImg from '@/assets/courses/chatgpt-advanced.jpg';
 import aiImageGenerationImg from '@/assets/courses/ai-image-generation.jpg';
 import aiAutomationImg from '@/assets/courses/ai-automation.jpg';
 import aiDataAnalysisImg from '@/assets/courses/ai-data-analysis.jpg';
+import chatgptLogo from '@/assets/logos/chatgpt-logo.png';
+import midjourneyLogo from '@/assets/logos/midjourney-logo.png';
+import dalleLogo from '@/assets/logos/dalle-logo.png';
+import n8nLogo from '@/assets/logos/n8n-logo.png';
 
 export const mockClasses: Class[] = [
   {
@@ -20,6 +24,7 @@ export const mockClasses: Class[] = [
     price: 599,
     capacity: 20,
     remainingSlots: 8,
+    logos: [chatgptLogo],
   },
   {
     id: '2',
@@ -48,6 +53,7 @@ export const mockClasses: Class[] = [
     price: 399,
     capacity: 50,
     remainingSlots: 32,
+    logos: [chatgptLogo],
   },
   {
     id: '4',
@@ -62,6 +68,7 @@ export const mockClasses: Class[] = [
     price: 699,
     capacity: 15,
     remainingSlots: 3,
+    logos: [midjourneyLogo, dalleLogo],
   },
   {
     id: '5',
@@ -76,6 +83,7 @@ export const mockClasses: Class[] = [
     price: 549,
     capacity: 40,
     remainingSlots: 28,
+    logos: [n8nLogo],
   },
   {
     id: '6',

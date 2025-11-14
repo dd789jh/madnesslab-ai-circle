@@ -14,6 +14,7 @@ export interface Class {
   capacity: number;
   remainingSlots: number;
   image?: string;
+  logos?: string[]; // Tool/platform logos to display
 }
 
 export interface Booking {
