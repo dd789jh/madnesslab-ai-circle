@@ -25,8 +25,17 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
   const isAlmostFull = classData.remainingSlots <= 5;
   
   return (
-    <Card className="p-6 hover:shadow-lg transition-shadow">
-      <div className="space-y-4">
+    <Card className="overflow-hidden hover:shadow-lg transition-shadow">
+      {classData.image && (
+        <div className="aspect-video w-full overflow-hidden">
+          <img 
+            src={classData.image} 
+            alt={language === 'zh' ? classData.title : classData.titleEn}
+            className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+      )}
+      <div className="p-6 space-y-4">
         <div className="flex items-start justify-between">
           <div className="flex-1">
             <h3 className="text-xl font-bold mb-2">
@@ -79,6 +88,7 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
               : t('立即预约', 'Book Now')}
           </Button>
         </div>
+      </div>
       </div>
     </Card>
   );

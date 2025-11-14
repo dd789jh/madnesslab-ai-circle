@@ -1,10 +1,15 @@
 import { Class } from '@/types/booking';
 
-export const mockClasses: Class[] = [
+export interface ClassWithImage extends Class {
+  image?: string;
+}
+
+export const mockClasses: ClassWithImage[] = [
   {
     id: '1',
     title: 'AI 生产力训练营',
     titleEn: 'AI Productivity Bootcamp',
+    image: '/src/assets/courses/ai-productivity.jpg',
     description: '学习如何用 AI 工具 10 倍提升工作效率',
     descriptionEn: 'Learn how to 10x your work efficiency with AI tools',
     dateTime: new Date(2025, 10, 20, 14, 0), // Nov 20, 2025, 2:00 PM
@@ -18,6 +23,7 @@ export const mockClasses: Class[] = [
     id: '2',
     title: 'AI 创业实战班',
     titleEn: 'AI Entrepreneurship Workshop',
+    image: '/src/assets/courses/ai-entrepreneurship.jpg',
     description: '从 0 到 1 打造 AI 驱动的商业模式',
     descriptionEn: 'Build AI-driven business models from scratch',
     dateTime: new Date(2025, 10, 22, 10, 0), // Nov 22, 2025, 10:00 AM
@@ -31,6 +37,7 @@ export const mockClasses: Class[] = [
     id: '3',
     title: 'ChatGPT 进阶应用',
     titleEn: 'Advanced ChatGPT Applications',
+    image: '/src/assets/courses/chatgpt-advanced.jpg',
     description: '深度挖掘 ChatGPT 的高级使用技巧',
     descriptionEn: 'Deep dive into advanced ChatGPT techniques',
     dateTime: new Date(2025, 10, 25, 19, 0), // Nov 25, 2025, 7:00 PM
@@ -44,6 +51,7 @@ export const mockClasses: Class[] = [
     id: '4',
     title: 'AI 图像生成大师班',
     titleEn: 'AI Image Generation Masterclass',
+    image: '/src/assets/courses/ai-image-generation.jpg',
     description: '掌握 Midjourney、DALL-E 等 AI 绘画工具',
     descriptionEn: 'Master AI art tools like Midjourney and DALL-E',
     dateTime: new Date(2025, 10, 27, 14, 30), // Nov 27, 2025, 2:30 PM
@@ -57,6 +65,7 @@ export const mockClasses: Class[] = [
     id: '5',
     title: 'AI 自动化工作流',
     titleEn: 'AI Automation Workflows',
+    image: '/src/assets/courses/ai-automation.jpg',
     description: '用 AI 自动化你的日常工作任务',
     descriptionEn: 'Automate your daily tasks with AI',
     dateTime: new Date(2025, 10, 29, 15, 0), // Nov 29, 2025, 3:00 PM
@@ -70,6 +79,7 @@ export const mockClasses: Class[] = [
     id: '6',
     title: 'AI 数据分析实战',
     titleEn: 'AI Data Analysis Workshop',
+    image: '/src/assets/courses/ai-data-analysis.jpg',
     description: '利用 AI 进行高效数据分析和决策',
     descriptionEn: 'Efficient data analysis and decision-making with AI',
     dateTime: new Date(2025, 11, 1, 10, 0), // Dec 1, 2025, 10:00 AM
