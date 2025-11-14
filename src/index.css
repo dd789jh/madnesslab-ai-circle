@@ -38,15 +38,30 @@ All colors MUST be HSL.
 
     --radius: 0.5rem;
 
-    /* AI Asylum custom tokens */
+    /* AI Asylum custom tokens - Light Mode */
     --neon-blue: 200 100% 50%;
+    --neon-blue-light: 200 100% 65%;
     --toxic-green: 140 100% 50%;
+    --toxic-green-light: 140 100% 65%;
+    --electric-purple: 280 100% 60%;
+    --cyber-pink: 330 100% 60%;
     --lab-grey: 220 18% 30%;
+    
+    /* Gradients - Light Mode */
     --gradient-cyber: linear-gradient(135deg, hsl(200 100% 50%), hsl(140 100% 50%));
+    --gradient-electric: linear-gradient(135deg, hsl(200 100% 55%), hsl(280 100% 60%));
+    --gradient-neon: linear-gradient(135deg, hsl(330 100% 60%), hsl(200 100% 55%), hsl(140 100% 55%));
     --gradient-dark: linear-gradient(180deg, hsl(220 18% 25%), hsl(220 18% 18%));
+    --gradient-card: linear-gradient(135deg, hsl(220 20% 98%), hsl(200 50% 98%));
+    --gradient-hero: linear-gradient(135deg, hsl(200 80% 95%), hsl(140 60% 95%));
+    
+    /* Glows & Shadows */
     --glow-blue: 0 0 30px hsl(200 100% 50% / 0.4);
     --glow-green: 0 0 30px hsl(140 100% 50% / 0.4);
+    --glow-purple: 0 0 30px hsl(280 100% 60% / 0.4);
+    --glow-multi: 0 0 40px hsl(200 100% 50% / 0.3), 0 0 60px hsl(140 100% 50% / 0.2);
     --shadow-cyber: 0 8px 32px hsl(200 100% 50% / 0.2);
+    --shadow-elevated: 0 20px 60px hsl(200 80% 50% / 0.15);
   }
 
   .dark {
@@ -78,11 +93,29 @@ All colors MUST be HSL.
     --input: 220 18% 28%;
     --ring: 200 100% 60%;
 
+    /* AI Asylum custom tokens - Dark Mode */
+    --neon-blue: 200 100% 60%;
+    --neon-blue-light: 200 100% 70%;
+    --toxic-green: 140 100% 50%;
+    --toxic-green-light: 140 100% 60%;
+    --electric-purple: 280 100% 65%;
+    --cyber-pink: 330 100% 65%;
+    
+    /* Gradients - Dark Mode */
     --gradient-cyber: linear-gradient(135deg, hsl(200 100% 60%), hsl(140 100% 50%));
+    --gradient-electric: linear-gradient(135deg, hsl(200 100% 60%), hsl(280 100% 65%));
+    --gradient-neon: linear-gradient(135deg, hsl(330 100% 65%), hsl(200 100% 60%), hsl(140 100% 55%));
     --gradient-dark: linear-gradient(180deg, hsl(220 20% 18%), hsl(220 20% 15%));
+    --gradient-card: linear-gradient(135deg, hsl(220 20% 22%), hsl(200 30% 25%));
+    --gradient-hero: linear-gradient(135deg, hsl(220 25% 20%), hsl(200 40% 22%));
+    
+    /* Glows & Shadows */
     --glow-blue: 0 0 40px hsl(200 100% 60% / 0.5);
     --glow-green: 0 0 40px hsl(140 100% 50% / 0.5);
+    --glow-purple: 0 0 40px hsl(280 100% 65% / 0.5);
+    --glow-multi: 0 0 50px hsl(200 100% 60% / 0.4), 0 0 70px hsl(140 100% 50% / 0.3);
     --shadow-cyber: 0 8px 32px hsl(200 100% 60% / 0.3);
+    --shadow-elevated: 0 20px 60px hsl(200 80% 50% / 0.2);
   }
 }
 
