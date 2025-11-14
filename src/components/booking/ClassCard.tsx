@@ -5,6 +5,7 @@ import { Calendar, Clock, MapPin, Users, Video } from "lucide-react";
 import { Class } from "@/types/booking";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { format } from "date-fns";
+import n8nLogo from "@/assets/logos/n8n-logo.png";
 
 interface ClassCardProps {
   classData: Class;
@@ -23,6 +24,7 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
   };
   
   const isAlmostFull = classData.remainingSlots <= 5;
+  const isN8NCourse = classData.title.includes('N8N') || classData.titleEn.includes('N8N');
   
   return (
     <Card className="overflow-hidden hover:shadow-lg transition-shadow">
@@ -38,9 +40,14 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
       <div className="p-6 space-y-4">
         <div className="flex items-start justify-between">
           <div className="flex-1">
-            <h3 className="text-xl font-bold mb-2">
-              {language === 'zh' ? classData.title : classData.titleEn}
-            </h3>
+            <div className="flex items-center gap-2 mb-2">
+              <h3 className="text-xl font-bold">
+                {language === 'zh' ? classData.title : classData.titleEn}
+              </h3>
+              {isN8NCourse && (
+                <img src={n8nLogo} alt="N8N" className="h-6 w-auto" />
+              )}
+            </div>
             <p className="text-muted-foreground text-sm">
               {language === 'zh' ? classData.description : classData.descriptionEn}
             </p>
