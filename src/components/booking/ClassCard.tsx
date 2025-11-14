@@ -38,18 +38,18 @@ const ClassCard = ({ classData, onBook }: ClassCardProps) => {
       <div className="p-6 space-y-4">
         <div className="flex items-start justify-between">
           <div className="flex-1">
-            <div className="flex items-center gap-2 mb-2 flex-wrap">
+            <div className="flex items-center gap-3 mb-2 flex-wrap">
               <h3 className="text-xl font-bold">
                 {language === 'zh' ? classData.title : classData.titleEn}
               </h3>
               {classData.logos && classData.logos.length > 0 && (
-                <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-2 px-2 py-1 bg-background/50 rounded-md border">
                   {classData.logos.map((logo, index) => (
                     <img 
                       key={index}
                       src={logo} 
                       alt="Tool logo" 
-                      className="h-5 w-auto object-contain" 
+                      className="h-8 w-auto object-contain" 
                     />
                   ))}
                 </div>
