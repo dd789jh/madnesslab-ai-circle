@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Users, Calendar, Lightbulb, Sparkles, MapPin } from "lucide-react";
+import { Users, Calendar, Lightbulb, Sparkles, MapPin, MessageCircle, Mail } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const CommunityC = () => {
@@ -93,24 +93,43 @@ const CommunityC = () => {
                 </p>
               </div>
               
-              <div className="flex flex-wrap justify-center gap-4">
-                <a 
-                  href="#" 
-                  className="px-8 py-4 rounded-full bg-accent/10 border border-accent/30 hover:bg-accent/20 transition-colors"
-                >
-                  <span className="text-accent font-semibold text-lg">{t("Telegram 频道", "Telegram Channel")}</span>
-                </a>
-                <a 
-                  href="#" 
-                  className="px-8 py-4 rounded-full bg-green-500/10 border border-green-500/30 hover:bg-green-500/20 transition-colors"
-                >
-                  <span className="text-green-600 font-semibold text-lg">WhatsApp</span>
-                </a>
+              <div>
+                <h4 className="text-lg font-semibold mb-4 text-foreground">
+                  {t("在线联系方式", "Online Contact")}
+                </h4>
+                <div className="flex flex-wrap justify-center gap-4">
+                  <a 
+                    href="#" 
+                    className="flex items-center gap-2 px-6 py-3 rounded-full bg-accent/10 border border-accent/30 hover:bg-accent/20 transition-colors"
+                  >
+                    <span className="text-accent font-semibold">{t("Telegram 频道", "Telegram Channel")}</span>
+                  </a>
+                  <a 
+                    href="#" 
+                    className="flex items-center gap-2 px-6 py-3 rounded-full bg-green-500/10 border border-green-500/30 hover:bg-green-500/20 transition-colors"
+                  >
+                    <span className="text-green-600 font-semibold">WhatsApp</span>
+                  </a>
+                  <a 
+                    href="#" 
+                    className="flex items-center gap-2 px-6 py-3 rounded-full bg-blue-500/10 border border-blue-500/30 hover:bg-blue-500/20 transition-colors"
+                  >
+                    <MessageCircle className="w-5 h-5 text-blue-600" />
+                    <span className="text-blue-600 font-semibold">{t("在线客服", "Live Chat")}</span>
+                  </a>
+                  <a 
+                    href="mailto:support@madnesslab.com" 
+                    className="flex items-center gap-2 px-6 py-3 rounded-full bg-purple-500/10 border border-purple-500/30 hover:bg-purple-500/20 transition-colors"
+                  >
+                    <Mail className="w-5 h-5 text-purple-600" />
+                    <span className="text-purple-600 font-semibold">support@madnesslab.com</span>
+                  </a>
+                </div>
               </div>
             </div>
             
             <p className="text-sm text-muted-foreground">
-              {t("* 具体链接将在加入后提供", "* Specific links will be provided after joining")}
+              {t("* Telegram 和 WhatsApp 链接将在加入后提供", "* Telegram and WhatsApp links will be provided after joining")}
             </p>
           </div>
 
