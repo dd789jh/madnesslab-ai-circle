@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Users, Calendar, Lightbulb, Sparkles } from "lucide-react";
+import { Users, Calendar, Lightbulb, Sparkles, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const CommunityC = () => {
@@ -70,38 +70,58 @@ const CommunityC = () => {
           <div className="p-8 md:p-12 rounded-2xl bg-card border border-accent/20 text-center">
             <Sparkles className="w-12 h-12 text-accent mx-auto mb-6" />
             <h3 className="text-2xl md:text-3xl font-bold mb-4">
-              {t("社群平台", "Community Platforms")}
+              {t("加入我们的社群", "Join Our Community")}
             </h3>
             <p className="text-base text-muted-foreground mb-8">
               {t(
-                "我们在多个平台建立了活跃的院友社群，你可以选择最适合自己的方式参与：",
-                "We have established active member communities on multiple platforms, you can choose the most suitable way to participate:"
+                "我们建立了活跃的线上交流平台，更重要的是，我们更喜欢在线下社区见面学习：",
+                "We have established active online communication platforms, but more importantly, we prefer to meet and learn in our offline community:"
               )}
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <div className="px-6 py-3 rounded-full bg-primary/10 border border-primary/30">
-                <span className="text-primary font-semibold">{t("Discord 社群", "Discord Community")}</span>
+            
+            <div className="space-y-6 mb-8">
+              <div className="p-6 rounded-xl bg-gradient-primary/5 border border-primary/20">
+                <MapPin className="w-10 h-10 text-primary mx-auto mb-4" />
+                <h4 className="text-xl font-bold mb-2 text-primary">
+                  {t("线下社区见面", "Offline Community Meetups")}
+                </h4>
+                <p className="text-muted-foreground">
+                  {t(
+                    "我们更喜欢面对面交流！定期举办线下聚会、工作坊和实践活动，让院友们真实相遇，深度交流",
+                    "We prefer face-to-face communication! Regularly organize offline gatherings, workshops and practical activities for members to truly meet and deeply exchange"
+                  )}
+                </p>
               </div>
-              <div className="px-6 py-3 rounded-full bg-accent/10 border border-accent/30">
-                <span className="text-accent font-semibold">{t("Telegram 频道", "Telegram Channel")}</span>
-              </div>
-              <div className="px-6 py-3 rounded-full bg-primary/10 border border-primary/30">
-                <span className="text-primary font-semibold">{t("微信社群", "WeChat Community")}</span>
+              
+              <div className="flex flex-wrap justify-center gap-4">
+                <a 
+                  href="#" 
+                  className="px-8 py-4 rounded-full bg-accent/10 border border-accent/30 hover:bg-accent/20 transition-colors"
+                >
+                  <span className="text-accent font-semibold text-lg">{t("Telegram 频道", "Telegram Channel")}</span>
+                </a>
+                <a 
+                  href="#" 
+                  className="px-8 py-4 rounded-full bg-green-500/10 border border-green-500/30 hover:bg-green-500/20 transition-colors"
+                >
+                  <span className="text-green-600 font-semibold text-lg">WhatsApp</span>
+                </a>
               </div>
             </div>
-            <p className="text-sm text-muted-foreground mt-8">
+            
+            <p className="text-sm text-muted-foreground">
               {t("* 具体链接将在加入后提供", "* Specific links will be provided after joining")}
             </p>
           </div>
 
           <div className="mt-12 p-8 rounded-2xl bg-gradient-card border border-primary/20">
             <p className="text-center text-base md:text-lg text-foreground/90">
-              <span className="text-primary font-bold">"一个人可以走得很快，</span>
+              <span className="text-primary font-bold">{t('"一个人可以走得很快，', '"You can go fast alone,')}</span>
               <br className="hidden md:block" />
-              <span className="text-accent font-bold">一群人可以走得很远。"</span>
+              <span className="text-accent font-bold">{t('一群人可以走得很远。"', 'but you can go far together."')}</span>
             </p>
             <p className="text-center text-sm text-muted-foreground mt-4">
-              在 AI 疯人院，你不是一个人在战斗
+              {t("在 AI 疯人院，你不是一个人在战斗", "At AI Madness Lab, you are not fighting alone")}
             </p>
           </div>
         </div>
