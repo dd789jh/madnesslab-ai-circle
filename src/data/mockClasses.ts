@@ -65,11 +65,11 @@ export const mockClasses: Class[] = [
   },
   {
     id: '5',
-    title: 'AI 自动化工作流',
-    titleEn: 'AI Automation Workflows',
+    title: 'AI 自动化工作流 (N8N)',
+    titleEn: 'AI Automation Workflows (N8N)',
     image: aiAutomationImg,
-    description: '用 AI 自动化你的日常工作任务',
-    descriptionEn: 'Automate your daily tasks with AI',
+    description: '使用 N8N 和 AI 自动化你的日常工作任务',
+    descriptionEn: 'Automate your daily tasks with N8N and AI',
     dateTime: new Date(2025, 10, 29, 15, 0), // Nov 29, 2025, 3:00 PM
     duration: 180,
     mode: 'online',
