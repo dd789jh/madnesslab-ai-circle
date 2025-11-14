@@ -26,7 +26,7 @@ const AsylumHero = () => {
         </div>
         
         <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-6xl lg:text-7xl">
-          <span className="block text-foreground">AI 疯实验室</span>
+          <span className="block text-foreground">AI 疯人院</span>
           <span className="block mt-2 text-2xl md:text-4xl lg:text-5xl bg-gradient-primary bg-clip-text text-transparent">
             AI Madness Lab
           </span>
@@ -42,7 +42,7 @@ const AsylumHero = () => {
         
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row mb-16">
           <Button size="lg" className="group shadow-medium text-base font-semibold">
-            加入实验室 / Join the Lab
+            申请入院 / Apply Now
             <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
           </Button>
           <Button size="lg" variant="outline" className="border-accent text-accent hover:bg-accent hover:text-accent-foreground">
@@ -66,7 +66,7 @@ const AsylumHero = () => {
         <div className="grid grid-cols-3 gap-6 max-w-3xl mx-auto">
           <div className="p-4 rounded-lg bg-card/50 border border-primary/20 backdrop-blur-sm">
             <div className="text-3xl md:text-4xl font-bold text-primary mb-2">1000+</div>
-            <div className="text-xs md:text-sm text-muted-foreground">研究员成员</div>
+            <div className="text-xs md:text-sm text-muted-foreground">院友成员</div>
           </div>
           <div className="p-4 rounded-lg bg-card/50 border border-accent/20 backdrop-blur-sm">
             <div className="text-3xl md:text-4xl font-bold text-accent mb-2">2049</div>

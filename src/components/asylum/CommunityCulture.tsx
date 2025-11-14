@@ -7,10 +7,10 @@ const CommunityC = () => {
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            这里不是学生群，是<span className="text-accent">疯狂研究所</span>
+            <span className="text-primary">AI 疯人院</span> 的社群文化
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto">
-            在 AI 疯实验室，我们打破传统的师生关系，建立了一个平等、开放、充满创造力的社群文化
+            在 AI 疯人院，我们打破传统的师生关系，建立了一个平等、开放、充满创造力的社群文化
           </p>
         </div>
 
@@ -20,9 +20,9 @@ const CommunityC = () => {
               <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Users className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-3">互称"研究员"</h3>
+              <h3 className="text-xl font-bold mb-3">互称"院友"</h3>
               <p className="text-sm text-muted-foreground">
-                没有老师和学生之分，每个人都是平等的探索者和创造者
+                在 AI 疯人院，没有"老师"和"学生"之分，大家都是院友。我们一起探索、一起成长，平等交流。
               </p>
             </CardContent>
           </Card>
@@ -34,7 +34,7 @@ const CommunityC = () => {
               </div>
               <h3 className="text-xl font-bold mb-3">疯狂实验日</h3>
               <p className="text-sm text-muted-foreground">
-                每月固定时间，研究员们分享最新 AI 实验、作品和商业案例
+                每月定期举办院友分享会，展示最新的 AI 实验成果和创意想法。在这里，没有"对错"，只有"敢不敢试"。
               </p>
             </CardContent>
           </Card>
@@ -59,7 +59,7 @@ const CommunityC = () => {
               社群平台
             </h3>
             <p className="text-base text-muted-foreground mb-8">
-              我们在多个平台建立了活跃的研究员社群，
+              我们在多个平台建立了活跃的院友社群，
               你可以选择最适合自己的方式参与：
             </p>
             <div className="flex flex-wrap justify-center gap-4">
@@ -85,7 +85,7 @@ const CommunityC = () => {
               <span className="text-accent font-bold">一群人可以走得很远。"</span>
             </p>
             <p className="text-center text-sm text-muted-foreground mt-4">
-              在 AI 疯实验室，你不是一个人在战斗
+              在 AI 疯人院，你不是一个人在战斗
             </p>
           </div>
         </div>
