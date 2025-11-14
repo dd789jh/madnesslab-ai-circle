@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import ScheduleList from "@/components/booking/ScheduleList";
 import CalendarView from "@/components/booking/CalendarView";
+import ReviewsSection from "@/components/booking/ReviewsSection";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Calendar, List } from "lucide-react";
 
@@ -55,6 +56,9 @@ const Courses = () => {
           </Tabs>
         </div>
       </main>
+
+      {/* Reviews Section */}
+      <ReviewsSection />
     </div>
   );
 };
