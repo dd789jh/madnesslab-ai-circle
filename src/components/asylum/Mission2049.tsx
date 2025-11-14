@@ -42,7 +42,7 @@ const Mission2049 = () => {
               在那个时代，不懂 AI 的人类将被边缘化
             </p>
             <p className="text-accent font-semibold">
-              AI 疯实验室帮助你提前建立未来优势
+              AI 疯人院帮助你提前建立未来优势
             </p>
           </div>
         </div>

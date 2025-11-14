@@ -8,11 +8,9 @@ const AsylumCTA = () => {
       <div className="container px-4 mx-auto">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
-              如果你已经<span className="text-accent">轻度发病</span>，
-              <br />
-              这里就是为你准备的地方。
-            </h2>
+          <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+            准备好加入 <span className="text-primary">AI 疯人院</span> 了吗？
+          </h2>
             <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
               不要等到 2049 才开始行动，现在就加入我们，提前建立未来优势
             </p>
@@ -21,7 +19,7 @@ const AsylumCTA = () => {
           <div className="p-8 md:p-12 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium mb-12">
             <div className="max-w-xl mx-auto">
               <h3 className="text-xl md:text-2xl font-bold text-center mb-8">
-                <span className="text-primary">立即申请</span> 加入 AI 疯实验室
+                <span className="text-primary">立即申请</span> 加入 AI 疯人院
               </h3>
               
               <div className="space-y-4 mb-8">
@@ -46,7 +44,7 @@ const AsylumCTA = () => {
                 size="lg" 
                 className="w-full group shadow-medium text-base font-semibold h-12"
               >
-                申请加入 AI 疯实验室
+                申请入院
                 <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
               </Button>
 
@@ -89,11 +87,12 @@ const AsylumCTA = () => {
               <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 3
               </div>
-              <h4 className="font-semibold mb-2">正式加入</h4>
+              <h4 className="font-semibold mb-2">正式入院</h4>
               <p className="text-sm text-muted-foreground">
-                加入社群，开始你的 2049 进化之旅
+                成为院友，开启你的 AI 增强之旅
               </p>
             </div>
+          </div>
           </div>
 
           {/* Reassurance */}
