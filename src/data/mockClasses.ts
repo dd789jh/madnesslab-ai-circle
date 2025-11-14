@@ -25,6 +25,10 @@ export const mockClasses: Class[] = [
     capacity: 20,
     remainingSlots: 8,
     logos: [chatgptLogo],
+    tags: [
+      { label: '热门', labelEn: 'Popular', variant: 'destructive' },
+      { label: '初级', labelEn: 'Beginner', variant: 'secondary' },
+    ],
   },
   {
     id: '2',
@@ -39,6 +43,10 @@ export const mockClasses: Class[] = [
     price: 899,
     capacity: 30,
     remainingSlots: 15,
+    tags: [
+      { label: '进阶', labelEn: 'Advanced', variant: 'default' },
+      { label: '实战', labelEn: 'Practical', variant: 'outline' },
+    ],
   },
   {
     id: '3',
@@ -54,6 +62,9 @@ export const mockClasses: Class[] = [
     capacity: 50,
     remainingSlots: 32,
     logos: [chatgptLogo],
+    tags: [
+      { label: '中级', labelEn: 'Intermediate', variant: 'secondary' },
+    ],
   },
   {
     id: '4',
@@ -69,6 +80,10 @@ export const mockClasses: Class[] = [
     capacity: 15,
     remainingSlots: 3,
     logos: [midjourneyLogo, dalleLogo],
+    tags: [
+      { label: '即将满额', labelEn: 'Almost Full', variant: 'destructive' },
+      { label: '创意设计', labelEn: 'Creative', variant: 'outline' },
+    ],
   },
   {
     id: '5',
@@ -84,6 +99,10 @@ export const mockClasses: Class[] = [
     capacity: 40,
     remainingSlots: 28,
     logos: [n8nLogo],
+    tags: [
+      { label: '新课程', labelEn: 'New', variant: 'destructive' },
+      { label: '中级', labelEn: 'Intermediate', variant: 'secondary' },
+    ],
   },
   {
     id: '6',
@@ -98,6 +117,10 @@ export const mockClasses: Class[] = [
     price: 799,
     capacity: 18,
     remainingSlots: 12,
+    tags: [
+      { label: '进阶', labelEn: 'Advanced', variant: 'default' },
+      { label: '实战', labelEn: 'Practical', variant: 'outline' },
+    ],
   },
 ];
 
