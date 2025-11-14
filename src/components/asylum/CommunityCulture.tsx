@@ -3,7 +3,7 @@ import { Users, Calendar, Lightbulb, Sparkles } from "lucide-react";
 
 const CommunityC = () => {
   return (
-    <section className="py-20 md:py-32 bg-gradient-dark">
+    <section className="py-20 md:py-32 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
@@ -17,7 +17,7 @@ const CommunityC = () => {
         <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-16">
           <Card className="border-primary/30 bg-card/50 backdrop-blur-sm">
             <CardContent className="p-8 text-center">
-              <div className="w-16 h-16 rounded-full bg-gradient-cyber flex items-center justify-center mx-auto mb-6 shadow-glow-blue">
+              <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Users className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-bold mb-3">互称"院友"</h3>
@@ -29,8 +29,8 @@ const CommunityC = () => {
 
           <Card className="border-accent/30 bg-card/50 backdrop-blur-sm">
             <CardContent className="p-8 text-center">
-              <div className="w-16 h-16 rounded-full bg-accent flex items-center justify-center mx-auto mb-6 shadow-glow-green">
-                <Calendar className="w-8 h-8 text-accent-foreground" />
+              <div className="w-16 h-16 rounded-full bg-gradient-warm flex items-center justify-center mx-auto mb-6 shadow-soft">
+                <Calendar className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-bold mb-3">疯友实验日</h3>
               <p className="text-sm text-muted-foreground">
@@ -41,7 +41,7 @@ const CommunityC = () => {
 
           <Card className="border-primary/30 bg-card/50 backdrop-blur-sm">
             <CardContent className="p-8 text-center">
-              <div className="w-16 h-16 rounded-full bg-gradient-cyber flex items-center justify-center mx-auto mb-6 shadow-glow-blue">
+              <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Lightbulb className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-bold mb-3">共享共创</h3>
@@ -78,7 +78,7 @@ const CommunityC = () => {
             </p>
           </div>
 
-          <div className="mt-12 p-8 rounded-2xl bg-gradient-dark border border-primary/20">
+          <div className="mt-12 p-8 rounded-2xl bg-gradient-card border border-primary/20">
             <p className="text-center text-base md:text-lg text-foreground/90">
               <span className="text-primary font-bold">"一个人可以走得很快，</span>
               <br className="hidden md:block" />

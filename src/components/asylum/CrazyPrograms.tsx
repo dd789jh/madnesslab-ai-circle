@@ -51,12 +51,12 @@ const CrazyPrograms = () => {
           {programs.map((program, index) => (
             <Card 
               key={index}
-              className={`border-border bg-card hover:border-primary/50 transition-all hover:shadow-cyber hover:-translate-y-2 ${
+              className={`border-border bg-card hover:border-primary/50 transition-all hover:shadow-medium hover:-translate-y-2 ${
                 index === 4 ? 'md:col-span-2 lg:col-span-1' : ''
               }`}
             >
               <CardHeader>
-                <div className="w-14 h-14 rounded-xl bg-gradient-cyber flex items-center justify-center mb-4 shadow-glow-blue">
+                <div className="w-14 h-14 rounded-xl bg-gradient-primary flex items-center justify-center mb-4 shadow-soft">
                   <program.icon className="w-7 h-7 text-white" />
                 </div>
                 <CardTitle className="text-xl">
@@ -76,7 +76,7 @@ const CrazyPrograms = () => {
         </div>
 
         <div className="mt-16 max-w-4xl mx-auto">
-          <div className="p-8 rounded-2xl bg-gradient-dark border border-accent/20">
+          <div className="p-8 rounded-2xl bg-gradient-card border border-accent/20">
             <p className="text-center text-base md:text-lg text-muted-foreground mb-4">
               <span className="text-accent font-bold">重要提醒：</span>
             </p>

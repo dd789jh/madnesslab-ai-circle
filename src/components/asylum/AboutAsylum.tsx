@@ -3,7 +3,7 @@ import { Brain, Zap } from "lucide-react";
 
 const AboutAsylum = () => {
   return (
-    <section className="py-20 md:py-32 bg-gradient-dark">
+    <section className="py-20 md:py-32 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
@@ -20,9 +20,9 @@ const AboutAsylum = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <Card className="border-primary/30 bg-card/50 backdrop-blur-sm shadow-cyber">
+          <Card className="border-primary/30 bg-card/50 backdrop-blur-sm shadow-medium">
             <CardContent className="p-8">
-              <div className="w-14 h-14 rounded-lg bg-gradient-cyber flex items-center justify-center mb-6 shadow-glow-blue">
+              <div className="w-14 h-14 rounded-lg bg-gradient-primary flex items-center justify-center mb-6 shadow-soft">
                 <Brain className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-xl md:text-2xl font-bold mb-4">从 AI 课程到未来学院</h3>
@@ -33,10 +33,10 @@ const AboutAsylum = () => {
             </CardContent>
           </Card>
 
-          <Card className="border-accent/30 bg-card/50 backdrop-blur-sm shadow-glow-green">
+          <Card className="border-accent/30 bg-card/50 backdrop-blur-sm shadow-medium">
             <CardContent className="p-8">
-              <div className="w-14 h-14 rounded-lg bg-accent flex items-center justify-center mb-6 shadow-glow-green">
-                <Zap className="w-7 h-7 text-accent-foreground" />
+              <div className="w-14 h-14 rounded-lg bg-gradient-warm flex items-center justify-center mb-6 shadow-soft">
+                <Zap className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-xl md:text-2xl font-bold mb-4">不是学生，是院友</h3>
               <p className="text-muted-foreground leading-relaxed">
