@@ -13,6 +13,7 @@ export interface Class {
   price: number;
   capacity: number;
   remainingSlots: number;
+  image?: string;
 }
 
 export interface Booking {
