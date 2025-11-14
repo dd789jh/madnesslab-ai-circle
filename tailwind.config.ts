@@ -47,17 +47,18 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        'neon-blue': "hsl(var(--neon-blue))",
+        'toxic-green': "hsl(var(--toxic-green))",
+        'lab-grey': "hsl(var(--lab-grey))",
       },
       backgroundImage: {
-        'gradient-primary': 'var(--gradient-primary)',
-        'gradient-hero': 'var(--gradient-hero)',
+        'gradient-cyber': 'var(--gradient-cyber)',
+        'gradient-dark': 'var(--gradient-dark)',
       },
       boxShadow: {
-        'glow': 'var(--shadow-glow)',
-        'card-custom': 'var(--shadow-card)',
-      },
-      transitionTimingFunction: {
-        'smooth': 'var(--transition-smooth)',
+        'glow-blue': 'var(--glow-blue)',
+        'glow-green': 'var(--glow-green)',
+        'cyber': 'var(--shadow-cyber)',
       },
       borderRadius: {
         lg: "var(--radius)",
