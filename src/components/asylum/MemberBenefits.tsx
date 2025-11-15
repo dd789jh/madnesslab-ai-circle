@@ -7,42 +7,42 @@ const MemberBenefits = () => {
   const benefits = [
     {
       icon: Workflow,
-      title: t("系统化 AI 训练", "Systematic AI Training"),
+      title: t("系统化 AI 训练", "Comprehensive AI Curriculum"),
       description: t(
         "完整的 AI 学习路径，从入门到精通，配合实战项目和院友社群支持",
-        "Complete AI learning path from beginner to expert, with practical projects and fellow community support"
+        "Structured learning pathway from foundations to mastery, complemented by hands-on projects and peer-driven community support"
       )
     },
     {
       icon: Gift,
-      title: t("可复制的工作流与模板", "Replicable Workflows & Templates"),
+      title: t("可复制的工作流与模板", "Battle-Tested Workflows & Templates"),
       description: t(
         "获取经过验证的 AI 工具配置、提示词模板、自动化脚本，拿来即用。",
-        "Get verified AI tool configs, prompt templates, automation scripts - ready to use."
+        "Access proven AI configurations, prompt libraries, and automation scripts — ready for immediate deployment."
       )
     },
     {
       icon: Users,
-      title: t("真实陪跑的社群", "Real Peer Support Community"),
+      title: t("真实陪跑的社群", "Active Peer Learning Network"),
       description: t(
         "加入活跃的院友社群，与志同道合的伙伴一起成长、分享和协作",
-        "Join active fellow community to grow, share and collaborate with like-minded partners"
+        "Join a vibrant community of like-minded fellows committed to collaborative growth, knowledge sharing, and mutual advancement"
       )
     },
     {
       icon: Rocket,
-      title: t("内容共创机会", "Co-creation Opportunities"),
+      title: t("内容共创机会", "Strategic Co-Creation Initiatives"),
       description: t(
         "与院友一起做项目、打造 IP、实现商业化，不只是学习者，更是创造者。",
-        "Build projects, create IP, achieve commercialization with fellows - not just learners, but creators."
+        "Collaborate with fellows on projects, build intellectual property, and achieve commercialization — you're not just learning, you're creating."
       )
     },
     {
       icon: TrendingUp,
-      title: t("面向 2049 的长期成长路径", "Long-term Growth Path to 2049"),
+      title: t("面向 2049 的长期成长路径", "Future-Proof Development Trajectory to 2049"),
       description: t(
         "不只是解决当下问题，而是建立持续进化的能力，始终保持未来优势。",
-        "Not just solving current problems, but building continuous evolution capabilities for future advantages."
+        "Beyond immediate solutions — cultivate continuous evolution capabilities to maintain competitive advantages well into the future."
       )
     }
   ];

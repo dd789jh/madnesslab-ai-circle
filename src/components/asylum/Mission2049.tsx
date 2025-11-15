@@ -32,13 +32,13 @@ const Mission2049 = () => {
           </h2>
           <div className="max-w-3xl mx-auto space-y-4 text-base md:text-lg text-muted-foreground">
             <p>
-              {t("2049 不只是一个年份，它代表着", "2049 is not just a year, it represents ")}<span className="text-foreground font-semibold">{t("人类与 AI 深度共生", "deep human-AI symbiosis")}</span>{t("的未来", " future")}
+              {t("2049 不只是一个年份，它代表着", "2049 isn't just a year — it represents a future of ")}<span className="text-foreground font-semibold">{t("人类与 AI 深度共生", "profound human-AI symbiosis")}</span>{t("的未来", "")}
             </p>
             <p>
-              {t("在那个时代，不懂 AI 的人类将被边缘化", "In that era, humans who don't understand AI will be marginalized")}
+              {t("在那个时代，不懂 AI 的人类将被边缘化", "In that era, those who fail to master AI will be marginalized")}
             </p>
             <p className="text-accent font-semibold">
-              {t("AI 疯人院帮助你提前建立未来优势", "AI Madness Lab helps you build future advantages in advance")}
+              {t("AI 疯人院帮助你提前建立未来优势", "AI Madness Lab empowers you to build decisive future advantages today")}
             </p>
           </div>
         </div>

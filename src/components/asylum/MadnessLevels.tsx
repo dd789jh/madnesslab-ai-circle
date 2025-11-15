@@ -11,30 +11,30 @@ const MadnessLevels = () => {
       level: t("轻度疯", "Mild Madness"),
       badge: "Level 1",
       color: "text-accent",
-      description: t("刚开始接触 AI，想系统入门", "New to AI, seeking systematic introduction"),
+      description: t("刚开始接触 AI，想系统入门", "New to AI, seeking structured foundations"),
       details: t(
         "你感受到了 AI 的强大，但还不知道如何系统化地应用。你需要的是一套完整的入门路径，帮你快速建立 AI 思维。",
-        "You've felt AI's power but don't know how to apply it systematically. You need a complete entry path to quickly build AI thinking."
+        "You've experienced AI's power but lack a systematic application framework. You need a comprehensive learning pathway to rapidly develop AI-native thinking."
       )
     },
     {
       level: t("中度疯", "Moderate Madness"),
       badge: "Level 2", 
       color: "text-primary",
-      description: t("已经用 AI 产出内容或赚钱，想放大效应", "Already using AI for content/income, want to amplify"),
+      description: t("已经用 AI 产出内容或赚钱，想放大效应", "Already generating AI-powered content or revenue, ready to scale"),
       details: t(
         "你已经尝到了 AI 的甜头，做出了一些成果。但你知道这只是冰山一角，你想要把这种效应放大 10 倍、100 倍。",
-        "You've tasted AI's benefits and achieved some results. But you know this is just the tip of the iceberg, you want to amplify this 10x, 100x."
+        "You've achieved tangible results with AI and tasted success. But you recognize this is merely the beginning — you're ready to amplify your impact 10x, even 100x."
       )
     },
     {
       level: t("重度疯", "Extreme Madness"),
       badge: "Level 3",
       color: "text-accent",
-      description: t("希望用 AI 重构人生与事业的人", "Want to restructure life and career with AI"),
+      description: t("希望用 AI 重构人生与事业的人", "Ready to fundamentally transform life and career with AI"),
       details: t(
         "你不满足于小打小闹，你想要彻底用 AI 重构自己的事业模式、收入结构、甚至人生轨迹。你准备好全力以赴了。",
-        "You're not satisfied with small wins. You want to completely restructure your business model, income structure, and even life trajectory with AI. You're ready to go all in."
+        "You're not content with incremental gains. You're prepared to fundamentally redesign your business model, revenue architecture, and life trajectory through AI. You're ready to commit fully."
       )
     }
   ];

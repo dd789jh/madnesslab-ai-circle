@@ -32,27 +32,27 @@ const WhoIsThisFor = () => {
     }
   ] : [
     {
-      text: "Entrepreneurs and freelancers who want to boost income with AI",
+      text: "Entrepreneurs and freelancers seeking to accelerate revenue growth through AI",
       icon: TrendingUp,
       color: "text-green-500"
     },
     {
-      text: "Professionals who want AI automation to reduce repetitive work",
+      text: "Professionals aiming to leverage AI automation to eliminate repetitive tasks",
       icon: Zap,
       color: "text-yellow-500"
     },
     {
-      text: "Content creators who want to build personal brand / media",
+      text: "Content creators ready to architect a personal brand or media presence",
       icon: Sparkles,
       color: "text-purple-500"
     },
     {
-      text: "Action-takers who feel anxious about the future but willing to change",
+      text: "Proactive individuals with future anxiety who are committed to transformation",
       icon: Target,
       color: "text-blue-500"
     },
     {
-      text: "The crazy ones who friends think are too obsessed with AI",
+      text: "The visionaries whose peers think they're obsessively passionate about AI",
       icon: Brain,
       color: "text-pink-500"
     }

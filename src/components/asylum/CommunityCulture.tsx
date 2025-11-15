@@ -29,7 +29,7 @@ const CommunityC = () => {
               <p className="text-sm text-muted-foreground">
                 {t(
                   '在 AI 疯人院，没有"老师"和"学生"之分，大家都是院友。我们一起探索、一起成长，平等交流。',
-                  'At AI Madness Lab, there are no "teachers" and "students" - everyone is a fellow member. We explore together, grow together, and communicate equally.'
+                  'At AI Madness Lab, we eliminate traditional hierarchies — there are no "teachers" or "students," only Fellows. We explore collaboratively, grow collectively, and exchange ideas as equals.'
                 )}
               </p>
             </CardContent>
@@ -40,11 +40,11 @@ const CommunityC = () => {
               <div className="w-16 h-16 rounded-full bg-gradient-warm flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Calendar className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-3">{t("疯狂实验日", "Crazy Experiment Day")}</h3>
+              <h3 className="text-xl font-bold mb-3">{t("疯狂实验日", "Innovation Lab Days")}</h3>
               <p className="text-sm text-muted-foreground">
                 {t(
                   '每月定期举办院友分享会，展示最新的 AI 实验成果和创意想法。在这里，没有"对错"，只有"敢不敢试"。',
-                  'Monthly member sharing sessions showcasing the latest AI experiment results and creative ideas. Here, there is no "right or wrong", only "dare to try".'
+                  'Monthly showcase sessions where Fellows present cutting-edge AI experiments and breakthrough ideas. Here, we celebrate bold experimentation over conventional correctness.'
                 )}
               </p>
             </CardContent>
@@ -55,11 +55,11 @@ const CommunityC = () => {
               <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
                 <Lightbulb className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold mb-3">{t("共享共创", "Share & Co-create")}</h3>
+              <h3 className="text-xl font-bold mb-3">{t("共享共创", "Collaborative Innovation")}</h3>
               <p className="text-sm text-muted-foreground">
                 {t(
                   "分享作品、策略、AI 工具配置，一起做项目、打造 IP",
-                  "Share works, strategies, AI tool configurations, work on projects together, and build IPs"
+                  "Share works, strategies, and AI configurations. Collaborate on projects, architect intellectual property, and co-create transformative initiatives."
                 )}
               </p>
             </CardContent>

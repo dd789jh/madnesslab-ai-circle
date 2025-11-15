@@ -16,7 +16,7 @@ const AsylumCTA = () => {
             <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
               {t(
                 "不要等到 2049 才开始行动，现在就加入我们，提前建立未来优势",
-                "Don't wait until 2049 to take action, join us now and build future advantages in advance"
+                "Don't wait until 2049 to take action — join us today and establish your competitive edge for the future"
               )}
             </p>
           </div>
