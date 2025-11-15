@@ -6,10 +6,26 @@ import ScheduleList from "@/components/booking/ScheduleList";
 import CalendarView from "@/components/booking/CalendarView";
 import ReviewsSection from "@/components/booking/ReviewsSection";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useSEO } from "@/hooks/useSEO";
 import { Calendar, List } from "lucide-react";
 
 const Courses = () => {
   const { t } = useLanguage();
+  
+  useSEO({
+    title: {
+      zh: "AI课程时间表 | AI Madness Lab - 预约专业AI培训课程",
+      en: "AI Course Schedule | AI Madness Lab - Book Professional AI Training"
+    },
+    description: {
+      zh: "查看AI疯人院完整课程时间表，涵盖ChatGPT、Midjourney、AI自动化等热门课程。支持在线预约，专业导师指导，助您快速掌握AI技能。",
+      en: "View the complete AI Madness Lab course schedule, featuring ChatGPT, Midjourney, AI automation, and more. Book online with professional instructors to master AI skills quickly."
+    },
+    keywords: {
+      zh: "AI课程,课程预约,AI培训时间表,ChatGPT课程,Midjourney课程,人工智能培训,在线AI学习,AI技能培训",
+      en: "AI courses, course booking, AI training schedule, ChatGPT courses, Midjourney courses, artificial intelligence training, online AI learning, AI skills training"
+    }
+  });
   const [viewMode, setViewMode] = useState<'list' | 'calendar'>('list');
 
   return (
