@@ -8,7 +8,6 @@ import WhoIsThisFor from "@/components/asylum/WhoIsThisFor";
 import MemberBenefits from "@/components/asylum/MemberBenefits";
 import CommunityCulture from "@/components/asylum/CommunityCulture";
 import AsylumCTA from "@/components/asylum/AsylumCTA";
-import AsylumFooter from "@/components/asylum/AsylumFooter";
 
 const Index = () => {
   return (
@@ -41,7 +40,6 @@ const Index = () => {
       <div id="cta">
         <AsylumCTA />
       </div>
-      <AsylumFooter />
     </div>
   );
 };
