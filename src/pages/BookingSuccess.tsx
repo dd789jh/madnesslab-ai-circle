@@ -3,6 +3,9 @@ import Navigation from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useSEO } from "@/hooks/useSEO";
+import { StructuredData } from "@/components/StructuredData";
+import { generateOrderConfirmationStructuredData, generateBreadcrumbStructuredData } from "@/utils/structuredData";
 import { Class, BookingFormData } from "@/types/booking";
 import { format } from "date-fns";
 import { CheckCircle, Calendar, Mail, MessageCircle, ArrowRight } from "lucide-react";
@@ -23,12 +26,40 @@ const BookingSuccess = () => {
     return null;
   }
 
+  useSEO({
+    title: {
+      zh: `预约成功 - ${classData.title} | AI Madness Lab`,
+      en: `Booking Successful - ${classData.titleEn} | AI Madness Lab`
+    },
+    description: {
+      zh: `您已成功预约 ${classData.title}。预约编号：${bookingId}`,
+      en: `You have successfully booked ${classData.titleEn}. Booking ID: ${bookingId}`
+    }
+  });
+
+  const orderConfirmationStructuredData = generateOrderConfirmationStructuredData(
+    classData,
+    bookingData,
+    bookingId,
+    language
+  );
+  const breadcrumbStructuredData = generateBreadcrumbStructuredData(
+    [
+      { name: t('首页', 'Home'), url: 'https://ai-madness-lab.com/' },
+      { name: t('课程', 'Courses'), url: 'https://ai-madness-lab.com/courses' },
+      { name: t('预约成功', 'Booking Success'), url: 'https://ai-madness-lab.com/booking-success' }
+    ],
+    language
+  );
+
   const formatDate = (date: Date) => {
     return format(date, language === 'zh' ? 'yyyy年MM月dd日 HH:mm' : 'MMM dd, yyyy HH:mm');
   };
 
   return (
     <div className="min-h-screen bg-background">
+      <StructuredData data={orderConfirmationStructuredData} />
+      <StructuredData data={breadcrumbStructuredData} />
       <Navigation />
       
       <main className="container px-4 mx-auto py-12 md:py-20">

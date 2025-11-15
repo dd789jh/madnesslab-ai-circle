@@ -7,6 +7,9 @@ import { Separator } from "@/components/ui/separator";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useSEO } from "@/hooks/useSEO";
+import { StructuredData } from "@/components/StructuredData";
+import { generateCheckoutStructuredData, generateBreadcrumbStructuredData } from "@/utils/structuredData";
 import { Class, BookingFormData } from "@/types/booking";
 import { format } from "date-fns";
 import { Calendar, Clock, CreditCard, Mail, MapPin, Phone, User, Video, Wallet } from "lucide-react";
@@ -29,6 +32,27 @@ const Checkout = () => {
     navigate('/courses');
     return null;
   }
+
+  useSEO({
+    title: {
+      zh: `确认订单 - ${classData.title} | AI Madness Lab`,
+      en: `Confirm Order - ${classData.titleEn} | AI Madness Lab`
+    },
+    description: {
+      zh: `确认您的课程预约信息并完成付款。课程：${classData.title}，价格：¥${classData.price}`,
+      en: `Confirm your course booking and complete payment. Course: ${classData.titleEn}, Price: ¥${classData.price}`
+    }
+  });
+
+  const checkoutStructuredData = generateCheckoutStructuredData(classData, bookingData, language);
+  const breadcrumbStructuredData = generateBreadcrumbStructuredData(
+    [
+      { name: t('首页', 'Home'), url: 'https://ai-madness-lab.com/' },
+      { name: t('课程', 'Courses'), url: 'https://ai-madness-lab.com/courses' },
+      { name: t('确认订单', 'Checkout'), url: 'https://ai-madness-lab.com/checkout' }
+    ],
+    language
+  );
 
   const formatDate = (date: Date) => {
     return format(date, language === 'zh' ? 'yyyy年MM月dd日 HH:mm' : 'MMM dd, yyyy HH:mm');
@@ -58,6 +82,8 @@ const Checkout = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <StructuredData data={checkoutStructuredData} />
+      <StructuredData data={breadcrumbStructuredData} />
       <Navigation />
       
       <main className="container px-4 mx-auto py-12 md:py-20">
