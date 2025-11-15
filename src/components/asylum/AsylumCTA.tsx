@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { ArrowRight, Calendar } from "lucide-react";
+import { ArrowRight, Calendar, Mail, User } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useToast } from "@/hooks/use-toast";
 import { z } from "zod";
@@ -97,28 +97,34 @@ const AsylumCTA = () => {
               
               <form onSubmit={handleSubmit} className="space-y-4 mb-8">
                 <div>
-                  <Input 
-                    type="text" 
-                    placeholder={t("你的名字", "Your Name")}
-                    className="h-12 text-base"
-                    value={formData.name}
-                    onChange={(e) => handleChange("name", e.target.value)}
-                    aria-invalid={!!errors.name}
-                  />
+                  <div className="relative">
+                    <User className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
+                    <Input 
+                      type="text" 
+                      placeholder={t("你的名字", "Your Name")}
+                      className="h-12 text-base pl-11"
+                      value={formData.name}
+                      onChange={(e) => handleChange("name", e.target.value)}
+                      aria-invalid={!!errors.name}
+                    />
+                  </div>
                   {errors.name && (
                     <p className="text-sm text-destructive mt-1">{errors.name}</p>
                   )}
                 </div>
 
                 <div>
-                  <Input 
-                    type="email" 
-                    placeholder={t("你的邮箱", "Your Email")}
-                    className="h-12 text-base"
-                    value={formData.email}
-                    onChange={(e) => handleChange("email", e.target.value)}
-                    aria-invalid={!!errors.email}
-                  />
+                  <div className="relative">
+                    <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
+                    <Input 
+                      type="email" 
+                      placeholder={t("你的邮箱", "Your Email")}
+                      className="h-12 text-base pl-11"
+                      value={formData.email}
+                      onChange={(e) => handleChange("email", e.target.value)}
+                      aria-invalid={!!errors.email}
+                    />
+                  </div>
                   {errors.email && (
                     <p className="text-sm text-destructive mt-1">{errors.email}</p>
                   )}
