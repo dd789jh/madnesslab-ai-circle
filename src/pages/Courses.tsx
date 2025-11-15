@@ -7,10 +7,14 @@ import CalendarView from "@/components/booking/CalendarView";
 import ReviewsSection from "@/components/booking/ReviewsSection";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useSEO } from "@/hooks/useSEO";
+import { StructuredData } from "@/components/StructuredData";
+import { generateCourseStructuredData, generateOrganizationStructuredData } from "@/utils/structuredData";
+import { mockClasses } from "@/data/mockClasses";
+import { mockReviews } from "@/data/mockReviews";
 import { Calendar, List } from "lucide-react";
 
 const Courses = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   
   useSEO({
     title: {
@@ -26,10 +30,16 @@ const Courses = () => {
       en: "AI courses, course booking, AI training schedule, ChatGPT courses, Midjourney courses, artificial intelligence training, online AI learning, AI skills training"
     }
   });
+
+  const courseStructuredData = generateCourseStructuredData(mockClasses, mockReviews, language);
+  const organizationStructuredData = generateOrganizationStructuredData(language);
+
   const [viewMode, setViewMode] = useState<'list' | 'calendar'>('list');
 
   return (
     <div className="min-h-screen bg-background">
+      <StructuredData data={courseStructuredData} />
+      <StructuredData data={organizationStructuredData} />
       <Navigation />
       
       <main className="container px-4 mx-auto py-12 md:py-20">
