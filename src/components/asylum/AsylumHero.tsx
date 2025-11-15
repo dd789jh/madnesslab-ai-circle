@@ -34,7 +34,7 @@ const AsylumHero = () => {
         </p>
         
         <p className="max-w-3xl mx-auto mb-10 text-base md:text-lg text-muted-foreground leading-relaxed">
-          {t("我们不是教你 AI 工具，我们训练你成为 2049 年仍然有优势的增强型人类。", "We don't teach you AI tools, we train you to become enhanced humans who thrive in 2049.")}
+          {t("我们不是教你 AI 工具，我们训练你成为 2049 年仍然有优势的增强型人类。", "We don't just teach AI tools — we empower you to become an enhanced human with lasting competitive advantages in 2049.")}
         </p>
         
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row mb-16">
@@ -54,8 +54,8 @@ const AsylumHero = () => {
             {t("疯狂，是未来的资格。", "Madness is the qualification for the future.")}
           </p>
           <div className="space-y-2 text-sm md:text-base text-muted-foreground">
-            <p>{t("欢迎来到 2049 的发射台", "Welcome to the 2049 Launchpad")}</p>
-            <p>{t("你不是疯，你只是比世界早五年", "You're not crazy, you're just 5 years ahead")}</p>
+            <p>{t("欢迎来到 2049 的发射台", "Welcome to Your 2049 Launchpad")}</p>
+            <p>{t("你不是疯，你只是比世界早五年", "You're not crazy — you're just 5 years ahead of the world")}</p>
           </div>
         </div>
 

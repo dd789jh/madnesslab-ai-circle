@@ -8,47 +8,47 @@ const CrazyPrograms = () => {
   const programs = [
     {
       icon: Zap,
-      title: t("AI 生产力狂暴模式", "AI Productivity Beast Mode"),
-      description: t("掌握最前沿的 AI 工具矩阵，构建自动化工作流。", "Master cutting-edge AI tool matrix and build automated workflows."),
+      title: t("AI 生产力狂暴模式", "AI Productivity Mastery"),
+      description: t("掌握最前沿的 AI 工具矩阵，构建自动化工作流。", "Master the cutting-edge AI toolkit and architect automated workflows."),
       details: t(
         "从 ChatGPT 到 Midjourney，从自动化脚本到智能助手，打造属于你的 AI 生产力系统。",
-        "From ChatGPT to Midjourney, from automation scripts to AI assistants, build your AI productivity system."
+        "From ChatGPT to Midjourney, from automation scripts to intelligent assistants — architect your personalized AI productivity ecosystem."
       )
     },
     {
       icon: TrendingUp,
-      title: t("AI 创业与收入裂变", "AI Entrepreneurship & Income Growth"),
-      description: t("用 AI 降低创业门槛，实现被动收入与规模化。", "Lower entrepreneurship barriers with AI, achieve passive income and scale."),
+      title: t("AI 创业与收入裂变", "AI Entrepreneurship & Revenue Acceleration"),
+      description: t("用 AI 降低创业门槛，实现被动收入与规模化。", "Leverage AI to lower entry barriers, unlock passive income, and achieve exponential scale."),
       details: t(
         "学会用 AI 快速测试商业想法、自动化营销、构建数字产品，让收入指数级增长。",
-        "Learn to rapidly test business ideas with AI, automate marketing, build digital products for exponential income growth."
+        "Master rapid business validation with AI, automate your marketing engine, and build scalable digital products for exponential revenue growth."
       )
     },
     {
       icon: Video,
-      title: t("AI 内容爆破体系", "AI Content Explosion System"),
-      description: t("短视频、文案、品牌内容的 AI 批量生产方法论。", "AI mass production methodology for videos, copy, and brand content."),
+      title: t("AI 内容爆破体系", "AI Content Engine"),
+      description: t("短视频、文案、品牌内容的 AI 批量生产方法论。", "Systematic AI methodology for producing video, copy, and brand content at scale."),
       details: t(
         "用 AI 实现内容的规模化生产，从 0 到 1 打造个人 IP，让内容为你自动工作。",
-        "Scale content production with AI, build personal brand from scratch, let content work automatically for you."
+        "Achieve industrial-scale content production with AI, build your personal brand from the ground up, and create self-sustaining content systems."
       )
     },
     {
       icon: Database,
-      title: t("第二大脑 × 自动化工作流", "Second Brain × Automated Workflow"),
-      description: t("构建你的数字分身，实现知识管理与任务自动化。", "Build your digital twin for knowledge management and task automation."),
+      title: t("第二大脑 × 自动化工作流", "Second Brain × Intelligent Automation"),
+      description: t("构建你的数字分身，实现知识管理与任务自动化。", "Architect your digital twin for advanced knowledge management and seamless task automation."),
       details: t(
         "用 AI 建立个人知识库、自动化日常工作、创建智能工作流，释放你的时间和精力。",
-        "Build personal knowledge base with AI, automate daily work, create smart workflows to free your time and energy."
+        "Construct an AI-powered personal knowledge repository, automate routine operations, and engineer intelligent workflows to reclaim your time and cognitive resources."
       )
     },
     {
       icon: Telescope,
-      title: t("2049 未来预言术", "2049 Future Prophecy"),
-      description: t("趋势分析、战略思维、未来洞察的训练体系。", "Training system for trend analysis, strategic thinking, and future insights."),
+      title: t("2049 未来预言术", "2049 Foresight Framework"),
+      description: t("趋势分析、战略思维、未来洞察的训练体系。", "Comprehensive training in trend analysis, strategic thinking, and future intelligence."),
       details: t(
         "学会像未来人一样思考，提前看到趋势，在变化中找到机会，建立长期优势。",
-        "Learn to think like future humans, see trends ahead, find opportunities in change, build long-term advantages."
+        "Develop future-forward thinking, identify emerging trends before they materialize, spot opportunities in disruption, and establish sustainable competitive advantages."
       )
     }
   ];
