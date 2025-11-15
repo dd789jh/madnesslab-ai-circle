@@ -8,8 +8,23 @@ import WhoIsThisFor from "@/components/asylum/WhoIsThisFor";
 import MemberBenefits from "@/components/asylum/MemberBenefits";
 import CommunityCulture from "@/components/asylum/CommunityCulture";
 import AsylumCTA from "@/components/asylum/AsylumCTA";
+import { useSEO } from "@/hooks/useSEO";
 
 const Index = () => {
+  useSEO({
+    title: {
+      zh: "AI 疯人院 | AI Madness Lab - 面向未来的人类增强计划",
+      en: "AI Madness Lab | 2049 Future Human Training Camp"
+    },
+    description: {
+      zh: "AI 疯人院 - 一个面向未来的AI学习社群，培养能够驾驭AI的超级个体。加入我们，成为2049年的未来人类。",
+      en: "AI Madness Lab - A future-oriented AI learning community that cultivates super individuals capable of mastering AI. Join us and become the future human of 2049."
+    },
+    keywords: {
+      zh: "AI学习,人工智能培训,AI课程,未来技能,人类增强,AI社群,ChatGPT,Midjourney",
+      en: "AI learning, artificial intelligence training, AI courses, future skills, human augmentation, AI community, ChatGPT, Midjourney"
+    }
+  });
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
