@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navigation from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Card } from "@/components/ui/card";
 import ScheduleList from "@/components/booking/ScheduleList";
 import CalendarView from "@/components/booking/CalendarView";
 import ReviewsSection from "@/components/booking/ReviewsSection";
@@ -11,7 +12,7 @@ import { StructuredData } from "@/components/StructuredData";
 import { generateCourseStructuredData, generateOrganizationStructuredData } from "@/utils/structuredData";
 import { mockClasses } from "@/data/mockClasses";
 import { mockReviews } from "@/data/mockReviews";
-import { Calendar, List } from "lucide-react";
+import { Calendar, List, CheckCircle, ArrowRight } from "lucide-react";
 
 const Courses = () => {
   const { t, language } = useLanguage();
@@ -56,6 +57,60 @@ const Courses = () => {
               )}
             </p>
           </div>
+
+          {/* Booking Steps Guide */}
+          <Card className="p-6 mb-8 bg-gradient-to-r from-primary/5 to-accent/5 border-primary/20">
+            <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
+              <CheckCircle className="w-5 h-5 text-primary" />
+              {t('预约流程', 'Booking Process')}
+            </h2>
+            <div className="grid md:grid-cols-4 gap-4">
+              <div className="flex items-start gap-3">
+                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">
+                  1
+                </div>
+                <div>
+                  <h3 className="font-semibold mb-1">{t('选择课程', 'Choose Course')}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {t('浏览课程并点击"立即预约"', 'Browse and click "Book Now"')}
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">
+                  2
+                </div>
+                <div>
+                  <h3 className="font-semibold mb-1">{t('填写信息', 'Fill Details')}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {t('填写您的联系信息', 'Enter your contact information')}
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">
+                  3
+                </div>
+                <div>
+                  <h3 className="font-semibold mb-1">{t('确认支付', 'Confirm Payment')}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {t('选择支付方式并确认', 'Select payment method and confirm')}
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">
+                  4
+                </div>
+                <div>
+                  <h3 className="font-semibold mb-1">{t('预约成功', 'Success')}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {t('等待课程通知', 'Wait for class notification')}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </Card>
 
           {/* View Toggle */}
           <Tabs value={viewMode} onValueChange={(v) => setViewMode(v as 'list' | 'calendar')} className="w-full">
