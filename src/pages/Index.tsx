@@ -9,8 +9,13 @@ import MemberBenefits from "@/components/asylum/MemberBenefits";
 import CommunityCulture from "@/components/asylum/CommunityCulture";
 import AsylumCTA from "@/components/asylum/AsylumCTA";
 import { useSEO } from "@/hooks/useSEO";
+import { StructuredData } from "@/components/StructuredData";
+import { generateWebSiteStructuredData, generateOrganizationStructuredData, generateBreadcrumbStructuredData } from "@/utils/structuredData";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Index = () => {
+  const { language, t } = useLanguage();
+  
   useSEO({
     title: {
       zh: "AI 疯人院 | AI Madness Lab - 面向未来的人类增强计划",
@@ -25,8 +30,21 @@ const Index = () => {
       en: "AI learning, artificial intelligence training, AI courses, future skills, human augmentation, AI community, ChatGPT, Midjourney"
     }
   });
+
+  const websiteStructuredData = generateWebSiteStructuredData(language);
+  const organizationStructuredData = generateOrganizationStructuredData(language);
+  const breadcrumbStructuredData = generateBreadcrumbStructuredData(
+    [
+      { name: t('首页', 'Home'), url: 'https://ai-madness-lab.com/' }
+    ],
+    language
+  );
+
   return (
     <div className="min-h-screen bg-background">
+      <StructuredData data={websiteStructuredData} />
+      <StructuredData data={organizationStructuredData} />
+      <StructuredData data={breadcrumbStructuredData} />
       <Navigation />
       <div id="hero">
         <AsylumHero />

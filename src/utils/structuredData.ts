@@ -110,3 +110,115 @@ export const generateOrganizationStructuredData = (language: 'zh' | 'en') => {
     ]
   };
 };
+
+export const generateWebSiteStructuredData = (language: 'zh' | 'en') => {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": language === 'zh' ? "AI 疯人院" : "AI Madness Lab",
+    "alternateName": "AI Madness Lab",
+    "url": "https://ai-madness-lab.com",
+    "description": language === 'zh'
+      ? "面向未来的 AI 学习社群，培养能够驾驭 AI 的超级个体"
+      : "Future-oriented AI learning community cultivating super individuals capable of mastering AI",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://ai-madness-lab.com/courses?search={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": language === 'zh' ? "AI 疯人院" : "AI Madness Lab",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ai-madness-lab.com/logo.png"
+      }
+    }
+  };
+};
+
+export const generateBreadcrumbStructuredData = (
+  items: Array<{ name: string; url: string }>,
+  language: 'zh' | 'en'
+) => {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": items.map((item, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "name": item.name,
+      "item": item.url
+    }))
+  };
+};
+
+export const generateCheckoutStructuredData = (
+  classData: Class,
+  bookingData: any,
+  language: 'zh' | 'en'
+) => {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Order",
+    "orderStatus": "https://schema.org/OrderProcessing",
+    "orderDate": new Date().toISOString(),
+    "orderedItem": {
+      "@type": "Course",
+      "name": language === 'zh' ? classData.title : classData.titleEn,
+      "description": language === 'zh' ? classData.description : classData.descriptionEn,
+      "provider": {
+        "@type": "Organization",
+        "name": language === 'zh' ? "AI 疯人院" : "AI Madness Lab"
+      },
+      "courseMode": classData.mode === 'online' ? 'online' : 'onsite',
+      "startDate": classData.dateTime.toISOString()
+    },
+    "price": classData.price,
+    "priceCurrency": "CNY",
+    "customer": {
+      "@type": "Person",
+      "name": bookingData.name,
+      "email": bookingData.email,
+      "telephone": bookingData.phone
+    }
+  };
+};
+
+export const generateOrderConfirmationStructuredData = (
+  classData: Class,
+  bookingData: any,
+  bookingId: string,
+  language: 'zh' | 'en'
+) => {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Order",
+    "orderNumber": bookingId,
+    "orderStatus": "https://schema.org/OrderDelivered",
+    "orderDate": new Date().toISOString(),
+    "orderedItem": {
+      "@type": "Course",
+      "name": language === 'zh' ? classData.title : classData.titleEn,
+      "description": language === 'zh' ? classData.description : classData.descriptionEn,
+      "provider": {
+        "@type": "Organization",
+        "name": language === 'zh' ? "AI 疯人院" : "AI Madness Lab"
+      },
+      "courseMode": classData.mode === 'online' ? 'online' : 'onsite',
+      "startDate": classData.dateTime.toISOString()
+    },
+    "price": classData.price,
+    "priceCurrency": "CNY",
+    "customer": {
+      "@type": "Person",
+      "name": bookingData.name,
+      "email": bookingData.email,
+      "telephone": bookingData.phone
+    },
+    "confirmationNumber": bookingId
+  };
+};
