@@ -39,9 +39,9 @@ const MadnessLevels = () => {
     }
   ];
   return (
-    <section className="py-20 md:py-32 bg-gradient-hero">
+    <section className="py-16 md:py-24 bg-gradient-hero">
       <div className="container px-4 mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary/10 border border-primary/30 mb-6">
             <Thermometer className="w-5 h-5 text-primary" />
             <span className="text-sm font-semibold text-primary uppercase tracking-wider">
@@ -59,7 +59,7 @@ const MadnessLevels = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-6xl mx-auto">
           {levels.map((level, index) => (
             <Card 
               key={index}

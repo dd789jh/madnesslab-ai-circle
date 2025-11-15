@@ -5,9 +5,9 @@ import { useLanguage } from "@/contexts/LanguageContext";
 const CommunityC = () => {
   const { t } = useLanguage();
   return (
-    <section className="py-20 md:py-32 bg-gradient-hero">
+    <section className="py-16 md:py-24 bg-gradient-hero">
       <div className="container px-4 mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
             <span className="text-primary">{t("AI 疯人院", "AI Madness Lab")}</span> {t("的社群文化", "Community Culture")}
           </h2>
@@ -19,7 +19,7 @@ const CommunityC = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-16">
+        <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto mb-12">
           <Card className="border-primary/30 bg-card/50 backdrop-blur-sm">
             <CardContent className="p-8 text-center">
               <div className="w-16 h-16 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-soft">
