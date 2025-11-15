@@ -1,10 +1,78 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ArrowRight, Calendar } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useToast } from "@/hooks/use-toast";
+import { z } from "zod";
+import whatsappLogo from "@/assets/logos/whatsapp-logo.png";
+import telegramLogo from "@/assets/logos/telegram-logo.png";
+
+const applicationSchema = z.object({
+  name: z.string().trim().min(1, { message: "Name is required" }).max(100),
+  email: z.string().trim().email({ message: "Invalid email address" }).max(255),
+  whatsapp: z.string().trim().min(1, { message: "WhatsApp is required" }).max(50),
+  telegram: z.string().trim().max(50).optional(),
+});
+
+type ApplicationForm = z.infer<typeof applicationSchema>;
 
 const AsylumCTA = () => {
   const { t } = useLanguage();
+  const { toast } = useToast();
+  const [formData, setFormData] = useState<ApplicationForm>({
+    name: "",
+    email: "",
+    whatsapp: "",
+    telegram: "",
+  });
+  const [errors, setErrors] = useState<Record<string, string>>({});
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    try {
+      applicationSchema.parse(formData);
+      
+      // TODO: Integrate with backend API
+      toast({
+        title: t("申请已提交", "Application Submitted"),
+        description: t("我们会尽快与您联系", "We will contact you soon"),
+      });
+      
+      // Reset form
+      setFormData({
+        name: "",
+        email: "",
+        whatsapp: "",
+        telegram: "",
+      });
+      setErrors({});
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        const newErrors: Record<string, string> = {};
+        error.errors.forEach((err) => {
+          if (err.path[0]) {
+            newErrors[err.path[0].toString()] = err.message;
+          }
+        });
+        setErrors(newErrors);
+      }
+    }
+  };
+
+  const handleChange = (field: keyof ApplicationForm, value: string) => {
+    setFormData(prev => ({ ...prev, [field]: value }));
+    // Clear error when user types
+    if (errors[field]) {
+      setErrors(prev => {
+        const newErrors = { ...prev };
+        delete newErrors[field];
+        return newErrors;
+      });
+    }
+  };
+
   return (
     <section className="py-16 md:py-24 bg-background">
       <div className="container px-4 mx-auto">
@@ -27,33 +95,84 @@ const AsylumCTA = () => {
                 <span className="text-primary">{t("立即申请", "Apply Now")}</span> {t("加入 AI 疯人院", "to Join AI Madness Lab")}
               </h3>
               
-              <div className="space-y-4 mb-8">
-                <Input 
-                  type="text" 
-                  placeholder={t("你的名字", "Your Name")}
-                  className="h-12 text-base"
-                />
-                <Input 
-                  type="email" 
-                  placeholder={t("你的邮箱", "Your Email")}
-                  className="h-12 text-base"
-                />
-                <Input 
-                  type="tel" 
-                  placeholder={t("你的微信号（可选）", "Your WeChat ID (Optional)")}
-                  className="h-12 text-base"
-                />
-              </div>
+              <form onSubmit={handleSubmit} className="space-y-4 mb-8">
+                <div>
+                  <Input 
+                    type="text" 
+                    placeholder={t("你的名字", "Your Name")}
+                    className="h-12 text-base"
+                    value={formData.name}
+                    onChange={(e) => handleChange("name", e.target.value)}
+                    aria-invalid={!!errors.name}
+                  />
+                  {errors.name && (
+                    <p className="text-sm text-destructive mt-1">{errors.name}</p>
+                  )}
+                </div>
 
-              <Button 
-                size="lg" 
-                className="w-full group shadow-medium text-base font-semibold h-12"
-              >
-                {t("申请入院", "Apply to Join")}
-                <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
-              </Button>
+                <div>
+                  <Input 
+                    type="email" 
+                    placeholder={t("你的邮箱", "Your Email")}
+                    className="h-12 text-base"
+                    value={formData.email}
+                    onChange={(e) => handleChange("email", e.target.value)}
+                    aria-invalid={!!errors.email}
+                  />
+                  {errors.email && (
+                    <p className="text-sm text-destructive mt-1">{errors.email}</p>
+                  )}
+                </div>
 
-              <div className="mt-6 text-center">
+                <div>
+                  <div className="relative">
+                    <img 
+                      src={whatsappLogo} 
+                      alt="WhatsApp" 
+                      className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5"
+                    />
+                    <Input 
+                      type="tel" 
+                      placeholder={t("你的 WhatsApp", "Your WhatsApp")}
+                      className="h-12 text-base pl-11"
+                      value={formData.whatsapp}
+                      onChange={(e) => handleChange("whatsapp", e.target.value)}
+                      aria-invalid={!!errors.whatsapp}
+                    />
+                  </div>
+                  {errors.whatsapp && (
+                    <p className="text-sm text-destructive mt-1">{errors.whatsapp}</p>
+                  )}
+                </div>
+
+                <div>
+                  <div className="relative">
+                    <img 
+                      src={telegramLogo} 
+                      alt="Telegram" 
+                      className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5"
+                    />
+                    <Input 
+                      type="text" 
+                      placeholder={t("你的 Telegram（可选）", "Your Telegram (Optional)")}
+                      className="h-12 text-base pl-11"
+                      value={formData.telegram}
+                      onChange={(e) => handleChange("telegram", e.target.value)}
+                    />
+                  </div>
+                </div>
+
+                <Button 
+                  type="submit"
+                  size="lg" 
+                  className="w-full group shadow-medium text-base font-semibold h-12"
+                >
+                  {t("申请入院", "Apply to Join")}
+                  <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
+                </Button>
+              </form>
+
+              <div className="text-center">
                 <Button 
                   variant="outline" 
                   size="lg"
@@ -84,7 +203,7 @@ const AsylumCTA = () => {
               </div>
               <h4 className="font-semibold mb-2">{t("初步沟通", "Initial Communication")}</h4>
               <p className="text-sm text-muted-foreground">
-                {t("我们会联系你，了解你的目标和期待", "We will contact you to understand your goals and expectations")}
+                {t("我们会通过 WhatsApp/Telegram 与你联系，了解你的目标", "We will contact you via WhatsApp/Telegram to understand your goals")}
               </p>
             </div>
 
