@@ -6,10 +6,10 @@ import { useLanguage } from "@/contexts/LanguageContext";
 const AsylumCTA = () => {
   const { t } = useLanguage();
   return (
-    <section className="py-20 md:py-32 bg-background">
+    <section className="py-16 md:py-24 bg-background">
       <div className="container px-4 mx-auto">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
+          <div className="text-center mb-10">
           <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
             {t("准备好加入", "Ready to Join")} <span className="text-primary">{t("AI 疯人院", "AI Madness Lab")}</span> {t("了吗？", "?")}
           </h2>
@@ -21,7 +21,7 @@ const AsylumCTA = () => {
             </p>
           </div>
 
-          <div className="p-8 md:p-12 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium mb-12">
+          <div className="p-6 md:p-10 rounded-2xl bg-gradient-card border border-primary/20 shadow-medium mb-10">
             <div className="max-w-xl mx-auto">
               <h3 className="text-xl md:text-2xl font-bold text-center mb-8">
                 <span className="text-primary">{t("立即申请", "Apply Now")}</span> {t("加入 AI 疯人院", "to Join AI Madness Lab")}
@@ -67,7 +67,7 @@ const AsylumCTA = () => {
           </div>
 
           {/* Process explanation */}
-          <div className="grid md:grid-cols-3 gap-6 mb-12">
+          <div className="grid md:grid-cols-3 gap-4 md:gap-6 mb-10">
             <div className="text-center p-6 rounded-xl bg-card border border-border">
               <div className="w-10 h-10 rounded-full bg-gradient-primary flex items-center justify-center mx-auto mb-4 text-white font-bold">
                 1

@@ -53,9 +53,9 @@ const CrazyPrograms = () => {
     }
   ];
   return (
-    <section className="py-20 md:py-32 bg-background">
+    <section className="py-16 md:py-24 bg-background">
       <div className="container px-4 mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
             {t("五大", "Five ")}<span className="text-primary">{t("疯学", "Mad Studies")}</span>{t("：未来人类的必修技能", ": Essential Skills for Future Humans")}
           </h2>
@@ -67,7 +67,7 @@ const CrazyPrograms = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-6xl mx-auto">
           {programs.map((program, index) => (
             <Card 
               key={index}

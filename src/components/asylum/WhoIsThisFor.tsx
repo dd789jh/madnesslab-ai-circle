@@ -58,10 +58,10 @@ const WhoIsThisFor = () => {
     }
   ];
   return (
-    <section className="py-20 md:py-32 bg-gradient-hero">
+    <section className="py-16 md:py-24 bg-gradient-hero">
       <div className="container px-4 mx-auto">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-16">
+          <div className="text-center mb-12">
             <h2 className="text-3xl md:text-5xl font-bold mb-6">
               {t("谁适合加入 ", "Who Should Join ")}<span className="text-primary">{t("AI 疯人院", "AI Madness Lab")}</span>{t("？", "?")}
             </h2>
@@ -70,7 +70,7 @@ const WhoIsThisFor = () => {
             </p>
           </div>
 
-          <div className="space-y-4 mb-12">
+          <div className="space-y-3 mb-10">
             {targetAudience.map((item, index) => {
               const IconComponent = item.icon;
               return (

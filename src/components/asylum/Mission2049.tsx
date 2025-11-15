@@ -21,9 +21,9 @@ const Mission2049 = () => {
     title: t("未来思维模型", "Future Thinking Model"),
     description: t("提前 5 年看到趋势，抓住时代红利", "See trends 5 years ahead and seize opportunities")
   }];
-  return <section className="py-20 md:py-32 bg-background">
+  return <section className="py-16 md:py-24 bg-background">
       <div className="container px-4 mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <div className="inline-block px-6 py-3 rounded-full bg-accent/10 border border-accent/30 mb-6">
             <span className="text-sm font-semibold text-accent uppercase tracking-wider">Mission</span>
           </div>
@@ -43,7 +43,7 @@ const Mission2049 = () => {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 max-w-6xl mx-auto">
           {missions.map((mission, index) => <div key={index} className="group p-6 rounded-xl bg-card border border-border hover:border-primary/50 transition-all hover:shadow-medium hover:-translate-y-2">
               <div className="w-12 h-12 rounded-lg bg-gradient-primary flex items-center justify-center mb-4 group-hover:shadow-soft transition-shadow">
                 <mission.icon className="w-6 h-6 text-white" />

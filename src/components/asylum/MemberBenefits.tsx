@@ -47,9 +47,9 @@ const MemberBenefits = () => {
     }
   ];
   return (
-    <section className="py-20 md:py-32 bg-background">
+    <section className="py-16 md:py-24 bg-background">
       <div className="container px-4 mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
             {t("成为", "Become a ")}<span className="text-accent">{t("院友", "Fellow")}</span>{t("，你将获得", ", You Will Get")}
           </h2>
@@ -58,7 +58,7 @@ const MemberBenefits = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-6xl mx-auto mb-12">
           {benefits.map((benefit, index) => (
             <div
               key={index}

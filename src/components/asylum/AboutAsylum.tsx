@@ -5,9 +5,9 @@ import { useLanguage } from "@/contexts/LanguageContext";
 const AboutAsylum = () => {
   const { t } = useLanguage();
   return (
-    <section className="py-20 md:py-32 bg-gradient-hero">
+    <section className="py-16 md:py-24 bg-gradient-hero">
       <div className="container px-4 mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
             {t("为什么叫", "Why")} <span className="text-primary">{t("AI 疯人院", "AI Madness Lab")}</span>{t("？", "?")}
           </h2>
@@ -56,7 +56,7 @@ const AboutAsylum = () => {
         </div>
 
         {/* Brand Story */}
-        <div className="mt-16 max-w-4xl mx-auto text-center">
+        <div className="mt-12 max-w-4xl mx-auto text-center">
           <div className="inline-block px-6 py-3 rounded-full bg-primary/10 border border-primary/30 mb-6">
             <span className="text-sm font-semibold text-primary uppercase tracking-wider">
               {t("品牌故事", "Brand Story")}
