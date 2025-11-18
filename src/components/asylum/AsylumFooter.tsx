@@ -89,15 +89,6 @@ const AsylumFooter = () => {
               <Twitter className="w-5 h-5" />
             </a>
             <a 
-              href="https://www.youtube.com/@derrickd4169" 
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-card border border-accent/30 flex items-center justify-center hover:bg-accent hover:border-accent transition-all hover:shadow-soft"
-              aria-label="YouTube"
-            >
-              <Youtube className="w-5 h-5" />
-            </a>
-            <a 
               href="#" 
               className="w-10 h-10 rounded-full bg-card border border-primary/30 flex items-center justify-center hover:bg-primary hover:border-primary transition-all hover:shadow-soft"
               aria-label="WeChat"
